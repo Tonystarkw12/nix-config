@@ -159,14 +159,20 @@ echo ""
 echo "==> 快照已刷新:"
 wc -l *.txt 2>/dev/null
 
-# 可选: 导出所有 conda 环境的 environment.yaml
+# 可选: 导出所有 conda/mamba 环境的 environment.yaml
 if [[ "${1:-}" == "--conda-yaml" ]]; then
   echo ""
-  echo "==> 导出 conda 环境 YAML (慢, 约 133 env)..."
+  echo "==> 导出 conda 环境 YAML..."
   mkdir -p conda
-  while read -r env; do
-    echo "    $env"
-    conda env export -n "$env" --no-builds > "conda/${env}.yaml" 2>/dev/null || true
-  done < conda-envs.txt
+
+  # conda env list 输出格式: name path  或  path path
+  # 用 -p <path> 导出, 环境名从路径提取
+  conda env list 2>/dev/null | awk 'NR>2 && $NF!="" && $NF!="#" {print $NF}' | while read -r env_path; do
+    [[ -z "$env_path" ]] && continue
+    env_name=$(basename "$env_path")
+    echo "    $env_name"
+    conda env export -p "$env_path" --no-builds > "conda/${env_name}.yaml" 2>/dev/null || true
+  done
+
   echo "    完成: $(ls conda/*.yaml 2>/dev/null | wc -l) 个 YAML"
 fi

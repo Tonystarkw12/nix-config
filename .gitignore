@@ -7,5 +7,4 @@
 # 备份
 *.bak.*
 
-# conda 环境 YAML (太大, 单独管理)
-snapshots/conda/
+# snapshots/conda/ 纳入版本管理

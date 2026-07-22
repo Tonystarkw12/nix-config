@@ -1,0 +1,21 @@
+name: /home/tony/anaconda3/envs/crewai
+channels:
+  - https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud/conda-forge
+  - https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/pro
+  - https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/r
+  - https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud/pytorch
+  - https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud/bioconda
+  - https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud/msys2
+  - https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main
+  - https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/free
+  - defaults
+  - /workspace/conda/output
+  - schrodinger
+  - conda-forge
+dependencies:
+  - _openmp_mutex=4.5
+  - libgcc=15.2.0
+  - libgomp=15.2.0
+  - libstdcxx=15.2.0
+  - uv=0.10.2
+prefix: /home/tony/anaconda3/envs/crewai
