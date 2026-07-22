@@ -1,0 +1,14 @@
+cpython-3.14.6-linux-x86_64-gnu     /home/tony/.linuxbrew/bin/python3.14 -> ../Cellar/python@3.14/3.14.6/bin/python3.14
+cpython-3.14.6-linux-x86_64-gnu     /home/tony/.linuxbrew/bin/python3 -> ../Cellar/python@3.14/3.14.6/bin/python3
+cpython-3.13.14-linux-x86_64-gnu    /home/tony/.linuxbrew/bin/python3.13 -> ../Cellar/python@3.13/3.13.14_1/bin/python3.13
+cpython-3.13.11-linux-x86_64-gnu    /home/tony/.local/share/uv/python/cpython-3.13.11-linux-x86_64-gnu/bin/python3.13
+cpython-3.12.3-linux-x86_64-gnu     /usr/bin/python3.12
+cpython-3.12.3-linux-x86_64-gnu     /usr/bin/python3 -> python3.12
+cpython-3.11.14-linux-x86_64-gnu    /home/tony/anaconda3/envs/nmrsim/bin/python3.11
+cpython-3.11.14-linux-x86_64-gnu    /home/tony/anaconda3/envs/nmrsim/bin/python3 -> python3.11
+cpython-3.11.14-linux-x86_64-gnu    /home/tony/anaconda3/envs/nmrsim/bin/python -> python3.11
+cpython-3.11.14-linux-x86_64-gnu    /home/tony/.local/bin/python3.11 -> /home/tony/.local/share/uv/python/cpython-3.11.14-linux-x86_64-gnu/bin/python3.11
+cpython-3.11.14-linux-x86_64-gnu    /home/tony/.local/share/uv/python/cpython-3.11.14-linux-x86_64-gnu/bin/python3.11
+cpython-3.10.19-linux-x86_64-gnu    /home/tony/pymol/bin/python3.10
+cpython-3.10.19-linux-x86_64-gnu    /home/tony/pymol/bin/python3 -> python3.10
+cpython-3.10.19-linux-x86_64-gnu    /home/tony/pymol/bin/python -> python3.10

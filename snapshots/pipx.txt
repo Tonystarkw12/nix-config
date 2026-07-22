@@ -1,0 +1,13 @@
+agentpeek 0.1.0
+code-review-graph 2.3.2
+crewai 1.9.3
+dataclaw 0.3.2
+hatch 1.17.0
+magika 1.0.2
+mcp2cli 1.6.0
+poetry 2.3.2
+ranger-fm 1.9.4
+sglang 0.5.8.post1
+sherlock-project 0.16.0
+sifty 0.7.0
+zotero-cli 0.3.0

@@ -1,0 +1,11 @@
+# IDE / 编辑器
+.codegraph/
+.cursor/
+.spec-workflow/
+.mimocode/
+
+# 备份
+*.bak.*
+
+# conda 环境 YAML (太大, 单独管理)
+snapshots/conda/

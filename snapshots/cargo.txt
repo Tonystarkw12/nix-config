@@ -1,0 +1,6 @@
+deepseek-tui
+deepseek-tui-cli
+himalaya
+rmux
+search-sessions
+sivtr

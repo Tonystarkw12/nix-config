@@ -1,0 +1,23 @@
+/home/tony node_modules (1921)
+├── @angular/cli@22.0.7
+├── @docmd/core@0.8.9
+├── @earendil-works/pi-coding-agent@0.80.6
+├── @elizaos/cli@1.7.2
+├── @ff-labs/fff-node@0.8.4
+├── @kilocode/cli@7.3.46
+├── @oh-my-pi/pi-coding-agent@14.5.5
+├── @planweave-ai/cli@0.2.2
+├── @tobilu/qmd@2.0.1
+├── bash-language-server@5.6.0
+├── clawhub@0.6.0
+├── gbrain@github:garrytan/gbrain#814258d
+├── node-llama-cpp@3.16.2
+├── oh-my-mermaid@0.2.0
+├── oh-my-opencode@3.5.1
+├── openship@0.2.1
+├── page-agent@1.5.6
+├── pyright@1.1.408
+├── qmd@0.0.0
+├── satteri@0.9.5
+├── tokscale@4.0.6
+└── yaml-language-server@1.21.0
