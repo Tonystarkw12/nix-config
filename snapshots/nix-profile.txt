@@ -1,0 +1,1493 @@
+Name:               [1mact[0m
+Flake attribute:    legacyPackages.x86_64-linux.act
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/6vvamxijhqgbbj1dz3likz7mr3q6a983-act-0.2.89
+
+Name:               [1magent-browser[0m
+Flake attribute:    legacyPackages.x86_64-linux.agent-browser
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/kajrwbwhdld3afx4qx26p8gj18r1mavz-agent-browser-0.27.0
+
+Name:               [1maliyun-cli[0m
+Flake attribute:    legacyPackages.x86_64-linux.aliyun-cli
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/f7gjb6bcwyqd6kjjraz59mc27vnggwg2-aliyun-cli-3.4.11
+
+Name:               [1mamber[0m
+Flake attribute:    legacyPackages.x86_64-linux.amber
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/9znqzfsr4qgq4ifny48mr2cldka8dc29-amber-0.6.1
+
+Name:               [1mamp[0m
+Flake attribute:    legacyPackages.x86_64-linux.amp
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/gpd6zkvfqr5zj3xn2znrb0qm179xaq49-amp-0.7.1
+
+Name:               [1mast-grep[0m
+Flake attribute:    legacyPackages.x86_64-linux.ast-grep
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/szmdh9r1vfn86hwiirj73qf40nd1ycvb-ast-grep-0.45.1
+
+Name:               [1matop[0m
+Flake attribute:    legacyPackages.x86_64-linux.atop
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/nm1inm3hgxzhxpb33sc1js6vgv78z3yf-atop-2.13.0
+
+Name:               [1matuin[0m
+Flake attribute:    legacyPackages.x86_64-linux.atuin
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/qd8fndbhwm90ji173c9brrrba1fgr9hv-atuin-18.19.0
+
+Name:               [1mauto-cpufreq[0m
+Flake attribute:    legacyPackages.x86_64-linux.auto-cpufreq
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/b31xx8q2dwypw44qq7j37czdy89d5rvy-python3.14-auto-cpufreq-3.1.0
+
+Name:               [1mautomake[0m
+Flake attribute:    legacyPackages.x86_64-linux.automake
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/s1ac1v1ayvq5mxxl138ksjbgncf7bz6c-automake-1.18.1
+
+Name:               [1mautorestic[0m
+Flake attribute:    legacyPackages.x86_64-linux.autorestic
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/75xaa5dvri6q1v7nmi734ycqh8zhid2p-autorestic-1.8.3
+
+Name:               [1mautossh[0m
+Flake attribute:    legacyPackages.x86_64-linux.autossh
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/gcd9av30vjdvr8yh0zj1j1jm6xf04sqn-autossh-1.4g
+
+Name:               [1mbaidupcs-go[0m
+Flake attribute:    legacyPackages.x86_64-linux.baidupcs-go
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/x1gny83nbxx08wms7a6ibj0ls93apqs5-baidupcs-go-4.0.2
+
+Name:               [1mbashly[0m
+Flake attribute:    legacyPackages.x86_64-linux.bashly
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/m9y1g9xvlvmvj386gcanfn88j88xw60b-bashly-1.2.10
+
+Name:               [1mbat[0m
+Flake attribute:    legacyPackages.x86_64-linux.bat
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/nnhq43c31bqrqw66k91a96p1b4bi5l4m-bat-0.26.1
+
+Name:               [1mbfs[0m
+Flake attribute:    legacyPackages.x86_64-linux.bfs
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/hgmlc1p17znk03nv7cqfwnfgcz30yv2b-bfs-4.1.4
+
+Name:               [1mbibiman[0m
+Flake attribute:    legacyPackages.x86_64-linux.bibiman
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/v7n2c516azyk9dqvld585ndn8v94l9ni-bibiman-0.15.0
+
+Name:               [1mbinsider[0m
+Flake attribute:    legacyPackages.x86_64-linux.binsider
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/mjxnsfcgr84z47hh2777qk8lxrra0jrm-binsider-0.3.2
+
+Name:               [1mbinutils[0m
+Flake attribute:    legacyPackages.x86_64-linux.binutils
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/j5rd8xm5zqgzcb0l19942ms7r96q0hip-binutils-wrapper-2.46 /nix/store/qfcdqv89v7w19sickzvayvj1iij97w0y-binutils-wrapper-2.46-man
+
+Name:               [1mbison[0m
+Flake attribute:    legacyPackages.x86_64-linux.bison
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/rqii6is0il669mfq0w1v5lkq578acn17-bison-3.8.2
+
+Name:               [1mbottom[0m
+Flake attribute:    legacyPackages.x86_64-linux.bottom
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/dal9k35fa149svh2s1lkxy5qwshs7f5b-bottom-0.14.8
+
+Name:               [1mbuku[0m
+Flake attribute:    legacyPackages.x86_64-linux.buku
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/jd4syd6s7kaxjm2rpmifcbnzvl4lln50-buku-5.1.1
+
+Name:               [1mbun[0m
+Flake attribute:    legacyPackages.x86_64-linux.bun
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/dynr642xrg1fib1y2ry70hybjmzvqz3y-bun-1.3.13
+
+Name:               [1mcertbot[0m
+Flake attribute:    legacyPackages.x86_64-linux.certbot
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/gd2p16f5amzf9cdl037dh54mzwzjgwax-python3.14-certbot-5.6.0
+
+Name:               [1mcfonts[0m
+Flake attribute:    legacyPackages.x86_64-linux.cfonts
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/iszgdmk2jzv85hlql6615nlaw6a6c32r-cfonts-1.3.0
+
+Name:               [1mcfssl[0m
+Flake attribute:    legacyPackages.x86_64-linux.cfssl
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/hsp9jr6wg8iv1qr20x1pi3cx33x25mz1-cfssl-1.6.5
+
+Name:               [1mcharm[0m
+Flake attribute:    legacyPackages.x86_64-linux.charm
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/psypbwx1jk43b1cccyb01jvkx0rwznas-charm-0.12.6
+
+Name:               [1mchromium[0m
+Flake attribute:    legacyPackages.x86_64-linux.chromium
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/rxf83sv2x0ja1hi6vdli6ijll5v15x9j-chromium-151.0.7922.173
+
+Name:               [1mcloudflared[0m
+Flake attribute:    legacyPackages.x86_64-linux.cloudflared
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/ja8sizv01lfjxljr27fb9llkvfm9zxrp-cloudflared-2026.8.2
+
+Name:               [1mcmake[0m
+Flake attribute:    legacyPackages.x86_64-linux.cmake
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/s35s3anz14hil6dk30m9ahax5447ap9r-cmake-4.3.4
+
+Name:               [1mcodegrab[0m
+Flake attribute:    legacyPackages.x86_64-linux.codegrab
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/hph3zjmr4v27z58xvxzwwis1yp06rwp5-codegrab-1.1.0
+
+Name:               [1mconan[0m
+Flake attribute:    legacyPackages.x86_64-linux.conan
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/34gvr47zj7hnhymddwfcx44miixhiylc-conan-2.31.2
+
+Name:               [1mcoreutils[0m
+Flake attribute:    legacyPackages.x86_64-linux.coreutils
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/97d5ygrvqj55f4nx1x34wfdcc7qn11c0-coreutils-9.11
+
+Name:               [1mcppcheck[0m
+Flake attribute:    legacyPackages.x86_64-linux.cppcheck
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/36693m5g1a2264dz9240kvmnzgnbm5m5-cppcheck-2.21.1-man /nix/store/m8qc2k1hhdab1iszlbkg9qzp42dchanc-cppcheck-2.21.1
+
+Name:               [1mcq[0m
+Flake attribute:    legacyPackages.x86_64-linux.cq
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/sp0kpk6bzxvyjfgilzjln1sg30rjqrw5-cq-2026.01.09-17.19
+
+Name:               [1mcroc[0m
+Flake attribute:    legacyPackages.x86_64-linux.croc
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/z6wj7fmgp7iqhb3fxqpk6hwf5k97n860-croc-11.1.0
+
+Name:               [1mcrudini[0m
+Flake attribute:    legacyPackages.x86_64-linux.crudini
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/7jrwbra1caz6466gc95lgr6zf6kd3lry-crudini-0.9.6
+
+Name:               [1mcsvdiff[0m
+Flake attribute:    legacyPackages.x86_64-linux.csvdiff
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/2yr7k2z7v7135cgdni69sg52xb676gi7-csvdiff-1.4.0
+
+Name:               [1mctop[0m
+Flake attribute:    legacyPackages.x86_64-linux.ctop
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/70592diwwpnbqhi0i1knpivnhhwvggyx-ctop-0.7.7
+
+Name:               [1mctx[0m
+Flake attribute:    legacyPackages.x86_64-linux.ctx
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-4Opnii0iGg8Dk8/rZ2IYh/HCHvg1B%2BUs5%2BQg%2BQy5c18%3D
+Store paths:        /nix/store/kyckra7ximi3lbqz5l7acy5g5kw60fs3-ctx-0-unstable-2023-09-03
+
+Name:               [1mcurl[0m
+Flake attribute:    legacyPackages.x86_64-linux.curl
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/rar2fq9fz6ilqb4ipbg3mgafw51hi9sx-curl-8.21.0-man /nix/store/wyhhly9yani8vcjx2qvmflbn96s1568m-curl-8.21.0-bin
+
+Name:               [1mczkawka[0m
+Flake attribute:    legacyPackages.x86_64-linux.czkawka
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/bcj5zwrf0avr9h00x903kr6r2vf8khqv-czkawka-12.0.1
+
+Name:               [1md2[0m
+Flake attribute:    legacyPackages.x86_64-linux.d2
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/n1a6ahr1g3mq9ppddwpd6zzxfl8z6igh-d2-0.8.1
+
+Name:               [1mdart[0m
+Flake attribute:    legacyPackages.x86_64-linux.dart
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/qpggxvncr1jwa7xjn0wf0i6045na7hki-dart-3.13.0
+
+Name:               [1mdasel[0m
+Flake attribute:    legacyPackages.x86_64-linux.dasel
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/020xpkjddnylrk04w7l0rfwffy6srgn8-dasel-3.11.2
+
+Name:               [1mdelta[0m
+Flake attribute:    legacyPackages.x86_64-linux.delta
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/lmz9v1q6b6djqkikmpivg36k4v164ysa-delta-0.19.2
+
+Name:               [1mdeno[0m
+Flake attribute:    legacyPackages.x86_64-linux.deno
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/pn1qbka1qfxw0wfbh1scsd2gvhv0dhj2-deno-2.9.4
+
+Name:               [1mdevbox[0m
+Flake attribute:    legacyPackages.x86_64-linux.devbox
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/dy7ym043xxld7mr1ab0xsagb8f68kvkw-devbox-0.17.5
+
+Name:               [1mdive[0m
+Flake attribute:    legacyPackages.x86_64-linux.dive
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/sss6m0nrwfmcnj3d309dqa1p0cgpnn72-dive-0.13.1
+
+Name:               [1mdoctoc[0m
+Flake attribute:    legacyPackages.x86_64-linux.doctoc
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/snkaafk2f0dywnphm6gy29pnccib6x92-doctoc-2.5.0
+
+Name:               [1mdocutils[0m
+Flake attribute:    legacyPackages.x86_64-linux.docutils
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/wilq9sn6fbibdwvxw5rg5aqy2gp8am7s-python3.14-docutils-0.23
+
+Name:               [1mdolt[0m
+Flake attribute:    legacyPackages.x86_64-linux.dolt
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/akhp86s8hxw1yh694nsrmrf9axb0fgb5-dolt-2.3.1
+
+Name:               [1mdomain-check[0m
+Flake attribute:    legacyPackages.x86_64-linux.domain-check
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/vsl9m8bidzbx3hjklmnssc1sc4r1x6s5-domain-check-1.0.2
+
+Name:               [1mdq[0m
+Flake attribute:    legacyPackages.x86_64-linux.dq
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/cd4y1b69gszk2izq8b31z3irn332yz4x-dq-20260601
+
+Name:               [1mdsq[0m
+Flake attribute:    legacyPackages.x86_64-linux.dsq
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/0al4nlssp3vaa1zmf0hb332rxn329hwn-dsq-0.23.0
+
+Name:               [1mduf[0m
+Flake attribute:    legacyPackages.x86_64-linux.duf
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/gmc6pfj1jnjxz540337iciiggr64lz6f-duf-0.9.1
+
+Name:               [1mdust[0m
+Flake attribute:    legacyPackages.x86_64-linux.dust
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/ppyvjmnq23jzj04i36zx42c5pi7n8id0-du-dust-1.2.5
+
+Name:               [1meget[0m
+Flake attribute:    legacyPackages.x86_64-linux.eget
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/q06liffi3qlaq24hh4190w2x8xfwp4vr-eget-1.3.4
+
+Name:               [1memacs[0m
+Flake attribute:    legacyPackages.x86_64-linux.emacs
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/2xwmfarxpr8br8y187rb5nj6rmsh38h4-emacs-30.2
+
+Name:               [1mentr[0m
+Flake attribute:    legacyPackages.x86_64-linux.entr
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/fri7ah4s03y2ymg0kpbvb79h7w7fwij1-entr-5.8
+
+Name:               [1mesbuild[0m
+Flake attribute:    legacyPackages.x86_64-linux.esbuild
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/bjqhpchr5rdrvpppiindgrrf0kdbw7z2-esbuild-0.27.2
+
+Name:               [1meza[0m
+Flake attribute:    legacyPackages.x86_64-linux.eza
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/hzgy65683y1rg04af4vmagpzbdp9myf2-eza-0.23.5 /nix/store/q71qi4gkxnfqaaqgyhgjfy1wpanm5cgr-eza-0.23.5-man
+
+Name:               [1mfail2ban[0m
+Flake attribute:    legacyPackages.x86_64-linux.fail2ban
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/28mb4xqi1bc3w657sdxmkwsvjys74bqh-fail2ban-1.1.1-man /nix/store/rpjs1khi671fmngk3kw3fp024dzczg4d-fail2ban-1.1.1
+
+Name:               [1mfastfetch[0m
+Flake attribute:    legacyPackages.x86_64-linux.fastfetch
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/dxym1dw98djf4gsixn9x19c00asgpx0w-fastfetch-2.67.1-man /nix/store/wyrxmz4vh88isb0iakr34lrqi779xx5z-fastfetch-2.67.1
+
+Name:               [1mfd[0m
+Flake attribute:    legacyPackages.x86_64-linux.fd
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/lkxaqcwwhnkkkgj5czjb6mh0mvk2q5zs-fd-10.4.2
+
+Name:               [1mfff[0m
+Flake attribute:    legacyPackages.x86_64-linux.fff
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/v834w2cz96jra33nv94g75in5pz50yny-fff-2.2
+
+Name:               [1mflare[0m
+Flake attribute:    legacyPackages.x86_64-linux.flare
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/zh0pl92cvacxvbfjl0il5zms32b15xmv-flare-1.15
+
+Name:               [1mflex[0m
+Flake attribute:    legacyPackages.x86_64-linux.flex
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/p2xwlbwhzlw5l267pscm9sdpanlz9sk6-flex-2.6.4
+
+Name:               [1mflow[0m
+Flake attribute:    legacyPackages.x86_64-linux.flow
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/f4kzyhx90lb9rmmggizgib9g0yqlg9bs-flow-0.318.0
+
+Name:               [1mfnm[0m
+Flake attribute:    legacyPackages.x86_64-linux.fnm
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/6xj3bdmip0qxcj402sxs091yagqdhqgb-fnm-1.39.0
+
+Name:               [1mfq[0m
+Flake attribute:    legacyPackages.x86_64-linux.fq
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/hp3kavbb5wwja1llypj1bj3n8liin8lb-fq-0.17.0
+
+Name:               [1mfresh-editor[0m
+Flake attribute:    legacyPackages.x86_64-linux.fresh-editor
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/y36c5pkkp4c54icnmqicpax14rvavy0g-fresh-0.4.6
+
+Name:               [1mfrp[0m
+Flake attribute:    legacyPackages.x86_64-linux.frp
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/mghp9bayds6wyzq1fc8r9v91zhsq6hq1-frp-0.70.1
+
+Name:               [1mftop[0m
+Flake attribute:    legacyPackages.x86_64-linux.ftop
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/1fgvh5yvzs4g9vsz5p7ypyybzs2mn14y-ftop-1.0
+
+Name:               [1mfzy[0m
+Flake attribute:    legacyPackages.x86_64-linux.fzy
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/y9b7rscy9cfvzx7vn6y3hkizaa90pcap-fzy-1.1
+
+Name:               [1mgcc14[0m
+Flake attribute:    legacyPackages.x86_64-linux.gcc14
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/a8jx159sqvk5s5zks34fzlcdgiaf7n8d-gcc-wrapper-14.4.0 /nix/store/wv1nn3xqhbks2xfyrlncrfs9dpv5ssc3-gcc-wrapper-14.4.0-man
+
+Name:               [1mgettext[0m
+Flake attribute:    legacyPackages.x86_64-linux.gettext
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/45v0zhdyy25r487v7fra7sdlrh5f17js-gettext-1.0 /nix/store/9pxwdkvw0cdknmsw8j536p844m2d3w3r-gettext-1.0-man
+
+Name:               [1mghidra[0m
+Flake attribute:    legacyPackages.x86_64-linux.ghidra
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/73qyyppnm3ygw5g50jwlm67s8qfj46hy-ghidra-12.1.2
+
+Name:               [1mgifsicle[0m
+Flake attribute:    legacyPackages.x86_64-linux.gifsicle
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/063k0fbh6ra1xhljl45kz5v8539zfc59-gifsicle-1.96
+
+Name:               [1mgit[0m
+Flake attribute:    legacyPackages.x86_64-linux.git
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/8wxs6573l730vxkqd6wp58kvxa19csll-git-2.55.0
+
+Name:               [1mgit-cliff[0m
+Flake attribute:    legacyPackages.x86_64-linux.git-cliff
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/33f0gd2xr8415lwqjwa9qnhwi21f5y3z-git-cliff-2.13.1
+
+Name:               [1mgitflow[0m
+Flake attribute:    legacyPackages.x86_64-linux.gitflow
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/kcfa5dyfpcn80dc6514qlv5mqbvzx9zs-gitflow-1.12.3
+
+Name:               [1mgitlab[0m
+Flake attribute:    legacyPackages.x86_64-linux.gitlab
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/71cs32b7pk4nphy6p4whyafr15jzg9nw-gitlab-19.3.0
+
+Name:               [1mgitleaks[0m
+Flake attribute:    legacyPackages.x86_64-linux.gitleaks
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/dmi3zxbmff31nb0j6y24wi2055k7ahsw-gitleaks-8.30.1
+
+Name:               [1mgitty[0m
+Flake attribute:    legacyPackages.x86_64-linux.gitty
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/6v7q6j7zm7j3pfp8d5k546rg2lzkhq1p-gitty-0.7.0
+
+Name:               [1mglab[0m
+Flake attribute:    legacyPackages.x86_64-linux.glab
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/ygqyrp74jq267id7bv2wf3rya1fva7wa-glab-1.114.0
+
+Name:               [1mglances[0m
+Flake attribute:    legacyPackages.x86_64-linux.glances
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/s2r2xjkr5zc7y4a6z5ddqv8i6llvlh3z-glances-4.5.6
+
+Name:               [1mgnumake[0m
+Flake attribute:    legacyPackages.x86_64-linux.gnumake
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/j3mkxawmvh2c8swqy0x5bvzh8jpjvbs7-gnumake-4.4.1-man /nix/store/zg22421nym5dxikl92978lqj6xf4jkax-gnumake-4.4.1
+
+Name:               [1mgo[0m
+Flake attribute:    legacyPackages.x86_64-linux.go
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/xrgn6m0c5vbz06467q06zdwnk6qqdl7z-go-1.26.5
+
+Name:               [1mgradle[0m
+Flake attribute:    legacyPackages.x86_64-linux.gradle
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/7p48k9lqyxr5fcmkd7dq4mghf3s3y9lg-gradle-8.14.4
+
+Name:               [1mgron[0m
+Flake attribute:    legacyPackages.x86_64-linux.gron
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/lgzgvk9m4845pqymfyfl28lpzcfmvf46-gron-0.7.1
+
+Name:               [1mgrpcurl[0m
+Flake attribute:    legacyPackages.x86_64-linux.grpcurl
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/855swp2q5nxgsih9y599wmr1xy4rmpwy-grpcurl-1.9.3
+
+Name:               [1mgtop[0m
+Flake attribute:    legacyPackages.x86_64-linux.gtop
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/na4p35lm39cad0ncrcj6amy2w7rradv8-gtop-1.1.5
+
+Name:               [1mharper[0m
+Flake attribute:    legacyPackages.x86_64-linux.harper
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/4nq23l54zgk97i82x52jbjx7rs4zhaqy-harper-2.8.0
+
+Name:               [1mhelix[0m
+Flake attribute:    legacyPackages.x86_64-linux.helix
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/wjppiwjind7r9gzs0a3ijmc6dwmmjgdk-helix-25.07.1
+
+Name:               [1mhello[0m
+Flake attribute:    legacyPackages.x86_64-linux.hello
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/lcxc2z1h2g8wq8dxfpizy1di85kyxnqx-hello-2.12.3
+
+Name:               [1mhelm[0m
+Flake attribute:    legacyPackages.x86_64-linux.helm
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/5bshjlhd5nn625hvbi258ndfwyxc306l-helm-0.9.0
+
+Name:               [1mherdr[0m
+Flake attribute:    legacyPackages.x86_64-linux.herdr
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/cf06z402myhqwhhrvdp8g52p19rs0dxk-herdr-0.8.2
+
+Name:               [1mhimalaya[0m
+Flake attribute:    legacyPackages.x86_64-linux.himalaya
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/hbl46n5fir1y4w2h49l64259z58wi1k4-himalaya-2.0.0
+
+Name:               [1mhome-assistant-cli[0m
+Flake attribute:    legacyPackages.x86_64-linux.home-assistant-cli
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/sm4501hknn29i6nizp8favigk78whs3n-homeassistant-cli-1.0.0
+
+Name:               [1mhome-manager[0m
+Flake attribute:    legacyPackages.x86_64-linux.home-manager
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/k83w89aqq3rwb3ah2ig5fn0sdmcazrib-home-manager-0-unstable-2026-08-06
+
+Name:               [1mhttpie[0m
+Flake attribute:    legacyPackages.x86_64-linux.httpie
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/f95gkwidrqn0nsmpzyras7x4jksw12ck-python3.14-httpie-3.2.4
+
+Name:               [1mhurl[0m
+Flake attribute:    legacyPackages.x86_64-linux.hurl
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/d8s7adnrrc0ppipykfby7h33kgxfmal1-hurl-8.0.1
+
+Name:               [1mhyperfine[0m
+Flake attribute:    legacyPackages.x86_64-linux.hyperfine
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/9xc9fxaz3gv3vrjvarisfbwrb15ik2p5-hyperfine-1.20.0
+
+Name:               [1migrep[0m
+Flake attribute:    legacyPackages.x86_64-linux.igrep
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/kiyskcf64fpr5smrp7zblgcpj17h1r4z-igrep-1.3.0
+
+Name:               [1mimagemagick[0m
+Flake attribute:    legacyPackages.x86_64-linux.imagemagick
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/8vqxf9rr4ahfvm27h3a3nqvym06d8ky4-imagemagick-7.1.2-29
+
+Name:               [1miperf3[0m
+Flake attribute:    legacyPackages.x86_64-linux.iperf3
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/hpn2aqwf9z2qyn2f0cx8fa9zc2wivf2n-iperf-3.21-man /nix/store/mh3r5b45dj25bbxm6dqibgf918fv3wbz-iperf-3.21
+
+Name:               [1mjadx[0m
+Flake attribute:    legacyPackages.x86_64-linux.jadx
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/6c0n3iw18zdj7cqmdnazvmy8nzizfxik-jadx-1.5.6
+
+Name:               [1mjaq[0m
+Flake attribute:    legacyPackages.x86_64-linux.jaq
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/jfi0ja6nq840zhxzmjzlqz6b7wygih8c-jaq-3.1.1
+
+Name:               [1mjdupes[0m
+Flake attribute:    legacyPackages.x86_64-linux.jdupes
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/8dk6l2fk4bb4y3bm5kgzr4s83czrxbxj-jdupes-1.31.1
+
+Name:               [1mjenkins[0m
+Flake attribute:    legacyPackages.x86_64-linux.jenkins
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/jpy752q97v4gys10540jn1fim1gwzarq-jenkins-2.568.2
+
+Name:               [1mjj[0m
+Flake attribute:    legacyPackages.x86_64-linux.jj
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/yvj7s17d1cbdmb662rd41cs7p7fgkmk7-jj-1.9.2
+
+Name:               [1mjsongrep[0m
+Flake attribute:    legacyPackages.x86_64-linux.jsongrep
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/b5sc6irpimc9h3s7cgw6jfw2pv6grv62-jsongrep-0.9.0
+
+Name:               [1mjust[0m
+Flake attribute:    legacyPackages.x86_64-linux.just
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/ni2dxycnhsp34y4qy6q44nw6pp6bj0l0-just-1.58.0 /nix/store/q3qkl9qssss7df0kj0p15an4rg95f5bs-just-1.58.0-man
+
+Name:               [1mkillport[0m
+Flake attribute:    legacyPackages.x86_64-linux.killport
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/p01fj49k12yac1bgjgi3s351kp4sy1sz-killport-2.0.2
+
+Name:               [1mkopia[0m
+Flake attribute:    legacyPackages.x86_64-linux.kopia
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/59q679brcnwik76wlzgn7k7acjvdb8bp-kopia-0.23.1
+
+Name:               [1mktop[0m
+Flake attribute:    legacyPackages.x86_64-linux.ktop
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/7z7d6wlkh83kznsjij3dppac54i5lgzc-kubectl-ktop-0.5.3
+
+Name:               [1mkubectl[0m
+Flake attribute:    legacyPackages.x86_64-linux.kubectl
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/87yqi8l6g2387fjhsvrhwaxggvjychq0-kubectl-1.36.3 /nix/store/f6gwa9fpd9b3qvpadfsj4gpz3f6xwgsl-kubectl-1.36.3-man
+
+Name:               [1mlazycli[0m
+Flake attribute:    legacyPackages.x86_64-linux.lazycli
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/q77rw0yc5720fss0s8saxinbf1sy7rk7-lazycli-0.1.15
+
+Name:               [1mlazydocker[0m
+Flake attribute:    legacyPackages.x86_64-linux.lazydocker
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/pk11xxfq6xpjlbkbvp2rpb80k05k2ivc-lazydocker-0.25.2
+
+Name:               [1mlazygit[0m
+Flake attribute:    legacyPackages.x86_64-linux.lazygit
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/8syysmx2hv7w5pwhyd5ggjkc5qbyqcc7-lazygit-0.64.1
+
+Name:               [1mlazyjournal[0m
+Flake attribute:    legacyPackages.x86_64-linux.lazyjournal
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/h7423vw1mrs66mjmpsjd3fsxq2khk457-lazyjournal-0.8.6
+
+Name:               [1mlazynpm[0m
+Flake attribute:    legacyPackages.x86_64-linux.lazynpm
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/a53ykxpg6kyi2kyqfhw9wp6bdc5a3vbc-lazynpm-0.1.4
+
+Name:               [1mlazyrsync[0m
+Flake attribute:    legacyPackages.x86_64-linux.lazyrsync
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/3qiwa5jwz22ic40q838ip5a9av42rxn2-lazyrsync-0.3.0
+
+Name:               [1mlazysql[0m
+Flake attribute:    legacyPackages.x86_64-linux.lazysql
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/ppk4zfsxvq5w02sx7hk76z1g1c39p8hr-lazysql-0.5.6
+
+Name:               [1mlftp[0m
+Flake attribute:    legacyPackages.x86_64-linux.lftp
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/nb8idq4sw5ykmx30ak4add0f9n1x25il-lftp-4.9.3
+
+Name:               [1mlitecli[0m
+Flake attribute:    legacyPackages.x86_64-linux.litecli
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/rhsrp6j8yc24451xs5i73hn69y5dvcvy-litecli-1.17.1
+
+Name:               [1mllama-cpp[0m
+Flake attribute:    legacyPackages.x86_64-linux.llama-cpp
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/yw4ww2368fwgyxhb9sbrci965r445z4b-llama-cpp-10408
+
+Name:               [1mllm[0m
+Flake attribute:    legacyPackages.x86_64-linux.llm
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/n4akjfl3s4yaf0hcbx329dms20gww4kg-python3-3.14.7-llm-0.31.1
+
+Name:               [1mllmfit[0m
+Flake attribute:    legacyPackages.x86_64-linux.llmfit
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/mfn9w1j8f19nhbdv63ffdmzxzanq2bc4-llmfit-1.1.9
+
+Name:               [1mllvm[0m
+Flake attribute:    legacyPackages.x86_64-linux.llvm
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/ivinav37bi3b7pnnzzl26hgpkraqbym2-llvm-21.1.8
+
+Name:               [1mlm_sensors[0m
+Flake attribute:    legacyPackages.x86_64-linux.lm_sensors
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/fbqgs252fx8vvasc9nq5hk1m5i1jbdl7-lm-sensors-3.6.2-man /nix/store/rq82r0ld9xay9p6vwlhqsgi93fkgpdcg-lm-sensors-3.6.2-bin
+
+Name:               [1mlsd[0m
+Flake attribute:    legacyPackages.x86_64-linux.lsd
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/3mkx57ji8gppkf68ahvab4f3b20k0njc-lsd-1.2.0
+
+Name:               [1mlua[0m
+Flake attribute:    legacyPackages.x86_64-linux.lua
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/39sxn6gm87mgrxld3s4zscjbsx7hp3ii-lua-5.2.4
+
+Name:               [1mlua-language-server[0m
+Flake attribute:    legacyPackages.x86_64-linux.lua-language-server
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/z32hkdjrh8yixwylym0m2gnl7707x5a1-lua-language-server-3.19.1
+
+Name:               [1mlychee[0m
+Flake attribute:    legacyPackages.x86_64-linux.lychee
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/yqhy56a20magjp6k7i8ay33mgkj1x5da-lychee-0.24.2
+
+Name:               [1mmandoc[0m
+Flake attribute:    legacyPackages.x86_64-linux.mandoc
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/3c25lhbvi15g0xvh35qp5s3qbvhk5300-mandoc-1.14.6
+
+Name:               [1mmaven[0m
+Flake attribute:    legacyPackages.x86_64-linux.maven
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/xrymbq4p3s7vsf921ygn87hd28b9zbhv-maven-3.9.16
+
+Name:               [1mmeson[0m
+Flake attribute:    legacyPackages.x86_64-linux.meson
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/gcawrfrj2512xy43yfxc6bvbw2p0ff20-meson-1.10.2
+
+Name:               [1mmgrep[0m
+Flake attribute:    legacyPackages.x86_64-linux.mgrep
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/mpklmvywgli8im18g2m1lvfyxa77lf8s-mgrep-0.1.13
+
+Name:               [1mmicromamba[0m
+Flake attribute:    legacyPackages.x86_64-linux.micromamba
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/2hr1dxmg0nq1r45r4hqcbr16a7kax1nd-micromamba-2.9.0
+
+Name:               [1mmiktex[0m
+Flake attribute:    legacyPackages.x86_64-linux.miktex
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/k7fzv5agzm8njmfjy2cgmpcbk6hj3f4l-miktex-25.12
+
+Name:               [1mmiller[0m
+Flake attribute:    legacyPackages.x86_64-linux.miller
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/h124ljpyvkprxhiw1x53vx2jvhd689h8-miller-6.21.0-man /nix/store/h8znk3by3bkyfsnyzdphd0xfc0625klj-miller-6.21.0
+
+Name:               [1mmint[0m
+Flake attribute:    legacyPackages.x86_64-linux.mint
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/djb6hrg6masv7s1z76r7ykkg840p9xk4-mint-0.29.0
+
+Name:               [1mmise[0m
+Flake attribute:    legacyPackages.x86_64-linux.mise
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/2xdl9l6cr28nxm22vynam9zjwwrys0n2-mise-2026.8.6
+
+Name:               [1mmmv[0m
+Flake attribute:    legacyPackages.x86_64-linux.mmv
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/x4zncr1w1c18kvxvhjillpbvvwqyf223-mmv-2.10
+
+Name:               [1mmycli[0m
+Flake attribute:    legacyPackages.x86_64-linux.mycli
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/hx29bf0bls6apkimwzsa1fg4j5y7nkad-mycli-1.44.2
+
+Name:               [1mnavi[0m
+Flake attribute:    legacyPackages.x86_64-linux.navi
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/6ydab80m123xsgh8lg307k7ii28307mh-navi-2.24.0
+
+Name:               [1mnethogs[0m
+Flake attribute:    legacyPackages.x86_64-linux.nethogs
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/ph7r4by2rj9al6kazwn2z3gmyb17wpnf-nethogs-0.9.0
+
+Name:               [1mninja[0m
+Flake attribute:    legacyPackages.x86_64-linux.ninja
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/vj0z9ncypj0qcp8jdcri68dls27inzm6-ninja-1.13.2
+
+Name:               [1mniv[0m
+Flake attribute:    legacyPackages.x86_64-linux.niv
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/alvczaaykvdkg2383ai9b8136jiql96m-niv-0.2.22-bin
+
+Name:               [1mnix-index[0m
+Flake attribute:    legacyPackages.x86_64-linux.nix-index
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/p32gilcxhmanripxlr72916s3wpr68za-nix-index-0.1.11
+
+Name:               [1mnnn[0m
+Flake attribute:    legacyPackages.x86_64-linux.nnn
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/qzvi4g1q5h18yz6wcfj3myx2b66h16xl-nnn-5.3
+
+Name:               [1mnodejs_24[0m
+Flake attribute:    legacyPackages.x86_64-linux.nodejs_24
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/glcp73hgagq2b24i80jlgbvj28vdb6kk-nodejs-24.19.0
+
+Name:               [1mnotify[0m
+Flake attribute:    legacyPackages.x86_64-linux.notify
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/p6hljqai971f7slhl888z9rl56ah5wkg-notify-1.0.7
+
+Name:               [1mnq[0m
+Flake attribute:    legacyPackages.x86_64-linux.nq
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/69lykxm1r42pn27l8shsplcc27vnfdqz-nq-1.0
+
+Name:               [1mntfy[0m
+Flake attribute:    legacyPackages.x86_64-linux.ntfy
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/z0hlvjyq3h3kfx065qhdnck6n3iv8krd-ntfy-2.7.1
+
+Name:               [1mnuget[0m
+Flake attribute:    legacyPackages.x86_64-linux.nuget
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/1g2ws01kibw6vgh64zmas9ichqilj43v-Nuget-6.6.1.2
+
+Name:               [1mnushell[0m
+Flake attribute:    legacyPackages.x86_64-linux.nushell
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/9vinnxl5ansgi4xca5yidpypwzwqss4h-nushell-0.115.0
+
+Name:               [1moci-cli[0m
+Flake attribute:    legacyPackages.x86_64-linux.oci-cli
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/5f3cbhf9a4b3w5ksx0yxgihaiqvh6mbr-oci-cli-3.90.2
+
+Name:               [1moh-my-posh[0m
+Flake attribute:    legacyPackages.x86_64-linux.oh-my-posh
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/ss1wq52q8qv24m3wkmr6ggpp5g5j66p5-oh-my-posh-30.6.5
+
+Name:               [1mollama[0m
+Flake attribute:    legacyPackages.x86_64-linux.ollama
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/wziwwzmk4siqznxfhlisb5c8118mxmq6-ollama-0.32.15
+
+Name:               [1mopenssl[0m
+Flake attribute:    legacyPackages.x86_64-linux.openssl
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/d4vvjf2zix40pq13w778cz4hkyna90ii-openssl-3.6.3-bin /nix/store/qfjhplgaj6zn71pd29p28wxngj5l4bys-openssl-3.6.3-man
+
+Name:               [1morca[0m
+Flake attribute:    legacyPackages.x86_64-linux.orca
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/r42ln7vhn9dcahfs8gys99amp0h314hv-orca-50.2
+
+Name:               [1mp7zip[0m
+Flake attribute:    legacyPackages.x86_64-linux.p7zip
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/24iyzdfav0x5nkcki8b2zimk2xay7fss-p7zip-17.06-man /nix/store/skwca13npxljlrdlrnj0xzjs8q4iicpg-p7zip-17.06
+
+Name:               [1mparallel[0m
+Flake attribute:    legacyPackages.x86_64-linux.parallel
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/apswv6hrph2vink5vbngpy1bq4jfmlz8-parallel-20260722 /nix/store/cfa3xrgb52v70vfgl1h8ixykapf27wbf-parallel-20260722-man
+
+Name:               [1mparu[0m
+Flake attribute:    legacyPackages.x86_64-linux.paru
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/f97x3w9braw815hsl5zy7zcim4zsx345-paru-2.1.0-unstable-2026-01-09
+
+Name:               [1mpatchelf[0m
+Flake attribute:    legacyPackages.x86_64-linux.patchelf
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/iyinjjn7gv8c77w9qgicfmz4mc4dwq5j-patchelf-0.15.2
+
+Name:               [1mpgcli[0m
+Flake attribute:    legacyPackages.x86_64-linux.pgcli
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/9h7kqfpb540vbbqdd4kghs18j7n53i82-python3.14-pgcli-4.5.0
+
+Name:               [1mpingme[0m
+Flake attribute:    legacyPackages.x86_64-linux.pingme
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/m2p5fka6vqr079n6i0xjlsvsmw6bx54m-pingme-0.2.7
+
+Name:               [1mpipx[0m
+Flake attribute:    legacyPackages.x86_64-linux.pipx
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/bp3pkzb1bsa593jz5wsfj9r5cafhmc5l-python3.14-pipx-1.16.6
+
+Name:               [1mpixi[0m
+Flake attribute:    legacyPackages.x86_64-linux.pixi
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/s0g501h2q9w54g1gyd7a1r8s66qfzc3g-pixi-0.77.0
+
+Name:               [1mpkg[0m
+Flake attribute:    legacyPackages.x86_64-linux.pkg
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/rf03v0bnirdyy3kk9rxmav55lklnhvhn-pkg-2.7.5
+
+Name:               [1mpkg-config[0m
+Flake attribute:    legacyPackages.x86_64-linux.pkg-config
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/0v0raqk1qw5g2a21km4xa1hwhaq4s976-pkg-config-wrapper-0.29.2 /nix/store/hfg67nkikfz1r5plfph4disyvj41mpm6-pkg-config-wrapper-0.29.2-man
+
+Name:               [1mplocate[0m
+Flake attribute:    legacyPackages.x86_64-linux.plocate
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/ry5jn5zhm1s8651aqqlnsyaps3y9y606-plocate-1.1.24
+
+Name:               [1mpm2[0m
+Flake attribute:    legacyPackages.x86_64-linux.pm2
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/ksc63pllkpsv02vs300axg6nqah98nkh-pm2-6.0.14
+
+Name:               [1mpowertop[0m
+Flake attribute:    legacyPackages.x86_64-linux.powertop
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/2gcwxhjy4hg7kvkmh30slqxljnfvzs25-powertop-2.15 /nix/store/ffi3hmx7gwf12bh12jbf71li5m1x8zsc-powertop-2.15-man
+
+Name:               [1mprocs[0m
+Flake attribute:    legacyPackages.x86_64-linux.procs
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/zjknadvwqdrhqpnwvgw8a2fd3yxj7h0m-procs-0.14.12
+
+Name:               [1mprogress[0m
+Flake attribute:    legacyPackages.x86_64-linux.progress
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/x4clvgk207nkpkprdwwnf6kn1yd4xypf-progress-0.17
+
+Name:               [1mprs[0m
+Flake attribute:    legacyPackages.x86_64-linux.prs
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/2hsrygdr05l6sl5czyzwirni7q1j724l-prs-0.5.7
+
+Name:               [1mqbittorrent-cli[0m
+Flake attribute:    legacyPackages.x86_64-linux.qbittorrent-cli
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/m4znmcshn2r5ghq41r0p82rlpwv7j5pa-qbittorrent-cli-1.8.24285.1
+
+Name:               [1mqman[0m
+Flake attribute:    legacyPackages.x86_64-linux.qman
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/hnkhh829dxn291cjy9glm2j8lxmyzpp5-qman-1.5.1
+
+Name:               [1mqsv[0m
+Flake attribute:    legacyPackages.x86_64-linux.qsv
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/1wksdmarpx9ffdc78w9pldpnn1dlmany-qsv-21.1.0
+
+Name:               [1mradare2[0m
+Flake attribute:    legacyPackages.x86_64-linux.radare2
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/y3vwz79dpn8236gjl574i6mfs92x1fn3-radare2-6.2.0
+
+Name:               [1mrailway[0m
+Flake attribute:    legacyPackages.x86_64-linux.railway
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/68kbajb4644s8v3gvx9rd7fm1lh148cy-railway-5.30.4
+
+Name:               [1mrclone-ui[0m
+Flake attribute:    legacyPackages.x86_64-linux.rclone-ui
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/a9538hkfb8hycqj101d6c961wx70nr77-rclone-ui-3.5.4
+
+Name:               [1mreflex[0m
+Flake attribute:    legacyPackages.x86_64-linux.reflex
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/d31iq5kbcbfb8g82jyqhql8gn9c3g5a9-reflex-0.3.2
+
+Name:               [1mrepgrep[0m
+Flake attribute:    legacyPackages.x86_64-linux.repgrep
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/kbsc4bsaidh3xizppd64klrkgp0xd8b7-repgrep-0.16.1
+
+Name:               [1mrich-cli[0m
+Flake attribute:    legacyPackages.x86_64-linux.rich-cli
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/lsgbyx6m0f7mhy54vdb626db42v3i51s-rich-cli-1.8.1
+
+Name:               [1mrig[0m
+Flake attribute:    legacyPackages.x86_64-linux.rig
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/1slzbgww9fh8j952ilh6z0d8z24j4xkq-rig-1.11
+
+Name:               [1mripgrep[0m
+Flake attribute:    legacyPackages.x86_64-linux.ripgrep
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/axp6zlky4x2v3jwcbq24a2cz25hzlw9b-ripgrep-15.2.0
+
+Name:               [1mripgrep-all[0m
+Flake attribute:    legacyPackages.x86_64-linux.ripgrep-all
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/d2ns2m0x3x0hsd590hsgln3mbadgsbjf-ripgrep-all-0.10.10
+
+Name:               [1mrmux[0m
+Flake attribute:    legacyPackages.x86_64-linux.rmux
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/dn17hpl0fdhhmq3b132xg0vybj5rdfnd-rmux-0.10.0
+
+Name:               [1mrs[0m
+Flake attribute:    legacyPackages.x86_64-linux.rs
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/fwi4kyzfa38670sn553v41jyl3ybqnwl-rs-20200313
+
+Name:               [1mrsync[0m
+Flake attribute:    legacyPackages.x86_64-linux.rsync
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/5zdskjaigxmdzjnsmws8cc9dp6ldf7ax-rsync-3.4.4
+
+Name:               [1mrtk[0m
+Flake attribute:    legacyPackages.x86_64-linux.rtk
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/i508krl60gni4bwlwnibrgv7iy0a40an-rtk-0.45.0
+
+Name:               [1mruby[0m
+Flake attribute:    legacyPackages.x86_64-linux.ruby
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/vdfpwl525qkka0xm3nc5hgdzxv2l4v71-ruby-3.4.9
+
+Name:               [1mruby-lsp[0m
+Flake attribute:    legacyPackages.x86_64-linux.ruby-lsp
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/8xli74vyq0g66pcl5q67b7ygm4fcsy5q-ruby3.4-ruby-lsp-0.26.3
+
+Name:               [1mrustup[0m
+Flake attribute:    legacyPackages.x86_64-linux.rustup
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/yhflfa4z62y7h05yszfvpyi4l5hax8rw-rustup-1.29.0
+
+Name:               [1ms5cmd[0m
+Flake attribute:    legacyPackages.x86_64-linux.s5cmd
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/dc3a3496md04qjfjr24swmwp9qg9aw86-s5cmd-2.3.0
+
+Name:               [1msad[0m
+Flake attribute:    legacyPackages.x86_64-linux.sad
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/m50mc9yp09ir9b9xs6gv56zjl03lgzvb-sad-0.4.32
+
+Name:               [1mscons[0m
+Flake attribute:    legacyPackages.x86_64-linux.scons
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/xrx9l1c5wh0k9ghp49ssn3v63gn359hk-scons-4.10.1
+
+Name:               [1msd[0m
+Flake attribute:    legacyPackages.x86_64-linux.sd
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/kkykfgsyjd4h85lpwl1j9q43jhcn41jr-sd-1.1.0
+
+Name:               [1msemantic-release[0m
+Flake attribute:    legacyPackages.x86_64-linux.semantic-release
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/39vjwsr0g6hp00z64m2kgjxn93bwiyx8-semantic-release-25.0.9
+
+Name:               [1msemgrep[0m
+Flake attribute:    legacyPackages.x86_64-linux.semgrep
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/4mv88j7ay5m5ak74nnwh2zs7qflzy39j-python3.14-semgrep-1.172.0
+
+Name:               [1mserf[0m
+Flake attribute:    legacyPackages.x86_64-linux.serf
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/v5a9aqva106vsiycms0xds8wq7v8gmrz-serf-1.3.10
+
+Name:               [1mshell2http[0m
+Flake attribute:    legacyPackages.x86_64-linux.shell2http
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/xj3xmi3yppv8r68mikz57xd8sx9b421w-shell2http-1.17.0
+
+Name:               [1mshellcheck[0m
+Flake attribute:    legacyPackages.x86_64-linux.shellcheck
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/arx11b315ynql817kgf0548307zm8w4r-shellcheck-0.11.0-bin /nix/store/in81hnf2nqr1rjj30g4gs06qd6wj6kpc-shellcheck-0.11.0-man /nix/store/r0lr0clv3lbqbqy5pzh4ypr90jl87dll-shellcheck-0.11.0-doc
+
+Name:               [1mshfmt[0m
+Flake attribute:    legacyPackages.x86_64-linux.shfmt
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/83klmqyg64fr3zv5zbnzb0fc6kda29f2-shfmt-3.13.1
+
+Name:               [1msmartdns[0m
+Flake attribute:    legacyPackages.x86_64-linux.smartdns
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/pkd0dcxal5h8776inl4z374qfjkwxqxq-smartdns-48.4
+
+Name:               [1msnyk[0m
+Flake attribute:    legacyPackages.x86_64-linux.snyk
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/fgj3ndxn0djg2aslchdhxjq1np2yz27m-snyk-1.1306.4
+
+Name:               [1mspeedtest-cli[0m
+Flake attribute:    legacyPackages.x86_64-linux.speedtest-cli
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/9lyfa4lgwrp90z9wn8r3f630jl5rn4xc-python3.14-speedtest-cli-2.1.3
+
+Name:               [1msq[0m
+Flake attribute:    legacyPackages.x86_64-linux.sq
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/kinfmyq5bl1kacvp6dshk9nrnjnas17f-sq-0.54.1
+
+Name:               [1msshfs[0m
+Flake attribute:    legacyPackages.x86_64-linux.sshfs
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/6j8f8npvsvj5cyri6ddzmvjldi7m3svi-sshfs-fuse-3.7.6 /nix/store/zh4c3154wc6ll8s9agr1d6hlwq6dzh0c-sshfs-fuse-3.7.6-man
+
+Name:               [1mstarship[0m
+Flake attribute:    legacyPackages.x86_64-linux.starship
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/31whsk2ib0y7jy2bncxsdhm14v500hi0-starship-1.26.0
+
+Name:               [1msubversion[0m
+Flake attribute:    legacyPackages.x86_64-linux.subversion
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/1890nxgnz66725mm11b0dm6212jcgzl7-subversion-1.14.5-man /nix/store/2rc461v4yqc1p104s2vq6xjawydfhw3j-subversion-1.14.5
+
+Name:               [1msuperfile[0m
+Flake attribute:    legacyPackages.x86_64-linux.superfile
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/f1pkk7qr4ray31ss5gssygsbqgr5d0d7-superfile-1.3.3
+
+Name:               [1mswig[0m
+Flake attribute:    legacyPackages.x86_64-linux.swig
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/v8lrb4xbi6v31ldqj77mndqqwzj5gqay-swig-4.4.1
+
+Name:               [1msymlinks[0m
+Flake attribute:    legacyPackages.x86_64-linux.symlinks
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/4mvdz7gr0hxr8ywvyqsba1mnj3ivh1w1-symlinks-1.4.3
+
+Name:               [1msystemctl-tui[0m
+Flake attribute:    legacyPackages.x86_64-linux.systemctl-tui
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/zhkj5lg43sxif9ynz6a4ljzl46amq5ig-systemctl-tui-0.8.0
+
+Name:               [1mtea[0m
+Flake attribute:    legacyPackages.x86_64-linux.tea
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/0kn3j0v9zk9icy98hjpjrv68mad0gz4q-tea-0.15.1
+
+Name:               [1mtelevision[0m
+Flake attribute:    legacyPackages.x86_64-linux.television
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/nj9damlqaak6p5pg8zsalqpq15v8m3v1-television-0.15.9
+
+Name:               [1mtexinfo[0m
+Flake attribute:    legacyPackages.x86_64-linux.texinfo
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/xnksx2cahyzbgs2dmsx20spxbzy9cxh0-texinfo-7.2
+
+Name:               [1mtgt[0m
+Flake attribute:    legacyPackages.x86_64-linux.tgt
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/cm4qkhx87976adlgfsajlbn3wg4qcx9w-tgt-1.0.95
+
+Name:               [1mtmate[0m
+Flake attribute:    legacyPackages.x86_64-linux.tmate
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/75lz1sm37dh6d2xpsz9mmdyx9dyirymi-tmate-unstable-2022-08-07
+
+Name:               [1mtmuxp[0m
+Flake attribute:    legacyPackages.x86_64-linux.tmuxp
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/78wfzrplirawcy0ymwcf0sfyrrz6xn0i-tmuxp-1.74.0
+
+Name:               [1mtoml-cli[0m
+Flake attribute:    legacyPackages.x86_64-linux.toml-cli
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/162vhcpi8q152h5g1djvybrwia70f46i-toml-cli-0.2.3
+
+Name:               [1mtre[0m
+Flake attribute:    legacyPackages.x86_64-linux.tre
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/l8qk6a02hvzg9wsavx300f97caj4vx95-tre-0.9.0
+
+Name:               [1mttyd[0m
+Flake attribute:    legacyPackages.x86_64-linux.ttyd
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/3yfk5kxw6c3zkjrcljjnfjpag9d11906-ttyd-1.7.7-man /nix/store/m0r3bjcdvhky2cqpcpx7sbfykc2hiabs-ttyd-1.7.7
+
+Name:               [1mturso[0m
+Flake attribute:    legacyPackages.x86_64-linux.turso
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/nnnvf6xk5qdzgxpw082ifwnj5byixq6d-turso-0.7.2
+
+Name:               [1musql[0m
+Flake attribute:    legacyPackages.x86_64-linux.usql
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/3lxlj39kdslgiyiv7148nvlh07zjlzah-usql-0.21.4
+
+Name:               [1mvalgrind[0m
+Flake attribute:    legacyPackages.x86_64-linux.valgrind
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/39iybd55afmpqlgf979ra06wj3q3wapa-valgrind-3.27.1 /nix/store/yjjv220q4m6kx4kxr620vwf44c9pks2v-valgrind-3.27.1-man
+
+Name:               [1mwatchexec[0m
+Flake attribute:    legacyPackages.x86_64-linux.watchexec
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/pql5qmjy2gjxdhsavr4lih0a9j4lwj3i-watchexec-2.5.1
+
+Name:               [1mwatchman[0m
+Flake attribute:    legacyPackages.x86_64-linux.watchman
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/lzsc5f6h0pw7pfa5j4npsaiwxnm01z68-watchman-2026.07.27.00
+
+Name:               [1mwebdav[0m
+Flake attribute:    legacyPackages.x86_64-linux.webdav
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/kr4j2ww8lj29f6a5y34vl40flk8np4p4-webdav-5.14.2
+
+Name:               [1mwget[0m
+Flake attribute:    legacyPackages.x86_64-linux.wget
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/hmysbdh7xnjl3dxc8f7qa7qh3r0k1n23-wget-1.25.0-man /nix/store/j4q7zd5shxn0k6ycl1q2hwwba1kdmcbq-wget-1.25.0
+
+Name:               [1mxclip[0m
+Flake attribute:    legacyPackages.x86_64-linux.xclip
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/zd4wv6k1mivi6yai6s9sjj7h8wvwjsaa-xclip-0.13
+
+Name:               [1mxh[0m
+Flake attribute:    legacyPackages.x86_64-linux.xh
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/cby1cxxr25zzyby8fxra0sg0fhq3xk93-xh-0.26.2
+
+Name:               [1mxlsx2csv[0m
+Flake attribute:    legacyPackages.x86_64-linux.xlsx2csv
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/9jdnhs19shhgwbn7dm1ig6ms90axl9nm-python3.14-xlsx2csv-0.8.6
+
+Name:               [1myazi[0m
+Flake attribute:    legacyPackages.x86_64-linux.yazi
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/w2ygw94b3qimz50pcmalqk5fw3sq80ls-yazi-26.8.15
+
+Name:               [1myq[0m
+Flake attribute:    legacyPackages.x86_64-linux.yq
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/m68wsv4pswxz2bjk7m5z8lfkgmvxw3x0-python3.14-yq-3.4.3
+
+Name:               [1myt-dlp[0m
+Flake attribute:    legacyPackages.x86_64-linux.yt-dlp
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/1wn474dn3iizab3nd4v0nwxpdpnqg8ys-yt-dlp-2026.08.19 /nix/store/46ykjzfgzx70qa76pzy82mvyqpq8gpqh-yt-dlp-2026.08.19-man
+
+Name:               [1mzellij[0m
+Flake attribute:    legacyPackages.x86_64-linux.zellij
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/qjsvlisipacrm271v14nx8f26z3l6gc0-zellij-0.45.0
+
+Name:               [1mzeroclaw[0m
+Flake attribute:    legacyPackages.x86_64-linux.zeroclaw
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/x4pvf2x4sjry6p06svz2682qrzxax5hc-zeroclaw-0.8.3
+
+Name:               [1mzig[0m
+Flake attribute:    legacyPackages.x86_64-linux.zig
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/fvlqxywq2p7h2147m0wdp8g0m38zdprp-zig-0.16.0
+
+Name:               [1mzimfw[0m
+Flake attribute:    legacyPackages.x86_64-linux.zimfw
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/19lzaz20c3hh423jfqg8w1jk6y05l5dz-zimfw-1.20.0
+
+Name:               [1mzinit[0m
+Flake attribute:    legacyPackages.x86_64-linux.zinit
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/d62lvyqpkbkgidikvnjsbhw3l9yyd17c-zinit-3.15.0-man /nix/store/qx5b8wa1qhk8p6l6qb17zfcp9b4ii750-zinit-3.15.0
+
+Name:               [1mzls[0m
+Flake attribute:    legacyPackages.x86_64-linux.zls
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/6jmsdrmsrqb4gsghabwqyix1a16c4cz6-zls-0.16.0
+
+Name:               [1mzoxide[0m
+Flake attribute:    legacyPackages.x86_64-linux.zoxide
+Original flake URL: flake:nixpkgs
+Locked flake URL:   https://mirrors.tuna.tsinghua.edu.cn/nix-channels/nixpkgs-unstable/nixexprs.tar.xz?narHash=sha256-ZEByVBPrWjUOLKInvr2aOGcy13/ObSLNEt/1o5ThyzA%3D
+Store paths:        /nix/store/cv689a97cvamnl42hi7acrc721lmhldl-zoxide-0.10.0

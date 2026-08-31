@@ -1,3 +1,7 @@
 1password-cli
 font-fira-code-nerd-font
-ngrok
+font-maple-mono
+font-maple-mono-nf
+font-maple-mono-nf-cn
+reasonix
+t3-code

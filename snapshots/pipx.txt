@@ -1,8 +1,10 @@
 agentpeek 0.1.0
+clawhunt 1.1.0
 code-review-graph 2.3.2
 crewai 1.9.3
 dataclaw 0.3.2
 hatch 1.17.0
+hedge-fund 2.1.0
 magika 1.0.2
 mcp2cli 1.6.0
 poetry 2.3.2

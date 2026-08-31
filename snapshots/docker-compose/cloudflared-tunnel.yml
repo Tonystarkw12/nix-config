@@ -1,0 +1,23 @@
+version: '3.8'
+
+services:
+  cloudflared:
+    # 使用指定的镜像和标签
+    image: cloudflare/cloudflared:latest
+    # 容器名称，方便管理
+    container_name: cloudflared-tunnel
+    # 容器退出后自动重启（除非手动停止）
+    restart: unless-stopped
+    # 命令参数，和原 run 命令保持一致
+    command:
+      - tunnel
+      - --no-autoupdate
+      - run
+      - --token
+      - eyJhIjoiZTEzZmU4Yjc3MTZmNGNiZDkwNjMyYzZhYWZjMzViN2YiLCJ0IjoiMDMxNjY0YjItOGQyMS00MDU1LWEwOTUtNGQxMzYwY2E0MGZiIiwicyI6IllXWmlabUV4T0dJdE9UVTRNQzAwTURNd0xXRTFaV1F0TkdRd1l6a3dNMk5pWVdZMSJ9
+    # 可选：添加日志配置，方便排查问题
+    logging:
+      driver: "json-file"
+      options:
+        max-size: "10m"
+        max-file: "3"

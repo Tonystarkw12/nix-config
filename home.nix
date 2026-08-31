@@ -45,7 +45,7 @@
 
 let
   # 稳定通道 + unstable 叠加, 兼顾稳定性和最新工具
-  unstable = import (fetchTarball "https://github.com/NixOS/nixpkgs/archive/nixpkgs-unstable.tar.gz") {
+  unstable = import (fetchTarball "https://ghproxy.201014.xyz/https://github.com/NixOS/nixpkgs/archive/nixpkgs-unstable.tar.gz") {
     config = { allowUnfree = true; };
   };
 in
@@ -58,6 +58,63 @@ in
   home.stateVersion = "25.11";
   programs.home-manager.enable = true;
   nixpkgs.config.allowUnfree = true;
+
+  # 国内镜像：清华 TUNA 优先；缺少对应镜像时使用稳定国内服务。
+  nix.settings = {
+    substituters = [
+      "https://mirrors.tuna.tsinghua.edu.cn/nix-channels/store"
+      "https://cache.nixos.org"
+    ];
+    trusted-public-keys = [
+      "cache.nixos.org-1:6NCHdD59X431o0gWypb0bMMS9s8rVgM49trNQq0="
+    ];
+  };
+
+  home.sessionVariables = {
+    HOMEBREW_API_DOMAIN = "https://mirrors.tuna.tsinghua.edu.cn/homebrew-bottles/api";
+    HOMEBREW_BOTTLE_DOMAIN = "https://mirrors.tuna.tsinghua.edu.cn/homebrew-bottles";
+    HOMEBREW_BREW_GIT_REMOTE = "https://mirrors.tuna.tsinghua.edu.cn/git/homebrew/brew.git";
+    HOMEBREW_CORE_GIT_REMOTE = "https://mirrors.tuna.tsinghua.edu.cn/git/homebrew/homebrew-core.git";
+    PIP_INDEX_URL = "https://pypi.tuna.tsinghua.edu.cn/simple";
+    UV_DEFAULT_INDEX = "https://pypi.tuna.tsinghua.edu.cn/simple";
+    npm_config_registry = "https://registry.npmmirror.com";
+    YARN_NPM_REGISTRY_SERVER = "https://registry.npmmirror.com";
+    BUN_CONFIG_REGISTRY = "https://registry.npmmirror.com";
+    RUSTUP_DIST_SERVER = "https://rsproxy.cn";
+    RUSTUP_UPDATE_ROOT = "https://rsproxy.cn/rustup";
+    GOPROXY = "https://goproxy.cn,direct";
+  };
+
+  xdg.configFile."pip/pip.conf".text = ''
+    [global]
+    index-url = https://pypi.tuna.tsinghua.edu.cn/simple
+  '';
+
+  xdg.configFile."uv/uv.toml".text = ''
+    default-index = "https://pypi.tuna.tsinghua.edu.cn/simple"
+  '';
+
+  xdg.configFile."cargo/config.toml".text = ''
+    [source.crates-io]
+    replace-with = "rsproxy-sparse"
+
+    [source.rsproxy-sparse]
+    registry = "sparse+https://rsproxy.cn/index/"
+  '';
+
+  xdg.configFile."conda/condarc".text = ''
+    channels:
+      - defaults
+    show_channel_urls: true
+    default_channels:
+      - https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/main
+      - https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/r
+      - https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/msys2
+    custom_channels:
+      conda-forge: https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud
+      pytorch: https://mirrors.tuna.tsinghua.edu.cn/anaconda/cloud
+      nvidia: https://mirrors.sustech.edu.cn/anaconda-extra/cloud
+  '';
 
   # ============================================================
   # § B. 已 Nix 化的 programs (home-manager 原生支持)
@@ -87,6 +144,15 @@ in
   programs.git = {
     enable = true;
     lfs.enable = true;
+    extraConfig.url = {
+      "https://ghproxy.201014.xyz/https://github.com/".insteadOf = [
+        "https://github.com/"
+        "http://github.com/"
+        "git://github.com/"
+      ];
+      "https://ghproxy.201014.xyz/https://raw.githubusercontent.com/".insteadOf = "https://raw.githubusercontent.com/";
+      "https://ghproxy.201014.xyz/https://codeload.github.com/".insteadOf = "https://codeload.github.com/";
+    };
     # userName = "tony";
     # userEmail = "...";
   };
@@ -113,15 +179,13 @@ in
     enable = true;
     package = pkgs.python312;
   };
-  programs.deno = {
-    enable = true;
-    package = pkgs.deno;
-  };
 
   # ============================================================
   # § C. home.packages — CLI 工具 / 开发工具 / 系统工具
   # ============================================================
   home.packages = with pkgs; [
+
+    deno
 
     # ---------- 容器 & 编排 ----------
     docker
@@ -168,6 +232,21 @@ in
     lm_sensors
     pciutils
     usbutils
+    file                # 文件类型检测
+    tree                # 目录树
+    lsof                # 打开文件列表
+    plocate             # 快速 locate
+    psmisc              # pstree/killall/fuser
+    hwinfo              # 硬件信息
+    smartmontools       # 硬盘 SMART
+    sysstat             # iostat/sar
+    vnstat              # 网络流量统计
+    ethtool             # 网卡工具
+    inotify-tools       # 文件系统事件
+    mtr                 # 网络诊断 (traceroute+ping)
+    traceroute
+    gocryptfs           # 加密文件系统
+    fuse3               # FUSE 支持
 
     # ---------- 网络 ----------
     curl
@@ -181,6 +260,9 @@ in
     rsync
     rclone
     lftp
+    miniupnpc           # UPnP
+    ipmitool            # IPMI 远程管理
+    chrony              # NTP 时间同步
 
     # ---------- 压缩 ----------
     zip
@@ -214,6 +296,90 @@ in
     pass
     age
     sshpass
+    clamav              # 杀毒扫描
+
+    # ---------- Shell / 系统工具 (从 apt 迁移) ----------
+    gnugrep             # 注意: 不是 grep
+    gnutar              # 注意: 不是 tar
+    gawk
+    gzip
+    less
+    dash                # POSIX shell
+    tcsh
+    hostname
+    tzdata
+    ncurses
+    patch
+    fakeroot
+    expect              # 自动化交互
+    maim                # 截图
+    xclip               # 剪贴板
+    xsel
+    xdotool             # X 自动化
+    xvfb                # 虚拟帧缓冲
+    mcrypt
+    musl
+    zlib
+
+    # ---------- 编程语言 / 开发工具 ----------
+    ruby                # Ruby 运行时
+    php                 # PHP 运行时
+    sqlite              # sqlite3 CLI
+    qemu                # 虚拟化
+    qrencode            # 二维码生成
+    silver-searcher     # ag (the silver searcher)
+    tigervnc            # VNC
+    msmtp               # 邮件发送
+
+    # ---------- brew-only 工具 (迁移到 nix) ----------
+    d2                  # 图表 DSL
+    dsq                 # 数据集 SQL
+    fnm                 # Node 版本管理
+    gradle              # Java 构建
+    jadx                # Java 反编译
+    jj                  # VCS (Jujutsu)
+    llama-cpp           # LLM 推理
+    mise                # 多语言版本管理
+    oci-cli             # Oracle Cloud CLI
+    radare2             # 逆向工程
+    shaderc             # Shader 编译器
+    valgrind            # 内存分析
+    yt-dlp              # 视频下载
+    z3                  # SMT 求解器
+
+    # ---------- nix profile → home.nix 声明式迁移 ----------
+    atuin               # shell history
+    bfs                 # 广度优先 find
+    certbot             # SSL 证书
+    cfssl               # TLS 工具
+    chromium            # 浏览器
+    croc                # 文件传输
+    dart                # Dart SDK
+    dolt                # 数据库
+    eget                # 二进制下载器
+    emacs               # 编辑器
+    fff                 # 文件管理器
+    flare               # Signal 客户端
+    flow                # Meta 类型检查
+    fq                  # 二进制数据工具
+    fresh-editor        # 编辑器
+    glab                # GitLab CLI
+    harper              # 英语语法检查
+    helix               # 编辑器
+    igrep               # 交互式 grep
+    jenkins             # CI/CD
+    lsd                 # ls 替代
+    mgrep               # grep 工具
+    miktex              # LaTeX
+    notify              # 通知工具
+    ntfy                # 通知服务
+    nushell             # Shell
+    paru                # AUR 助手
+    rig                 # R 版本管理
+    rmux                # tmux 工具
+    superfile           # 文件管理器
+    xlsx2csv            # Excel 转 CSV
+    zellij              # 终端复用器
 
     # ---------- 其他 brew 中有、apt 中有, 直接 Nix 化 ----------
     fd

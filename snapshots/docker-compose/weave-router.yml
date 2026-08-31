@@ -1,0 +1,11 @@
+# Host-side remap only: container still listens on 8080 internally.
+# Claude Code etc. point at http://localhost:8081 (--base-url install).
+services:
+  server:
+    ports: !override
+      - "8081:8080"
+  pubsub-emulator:
+    image: weave-pubsub-emulator:local
+    build:
+      context: ./.local
+      dockerfile: pubsub.Dockerfile

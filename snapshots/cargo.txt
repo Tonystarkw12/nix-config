@@ -1,6 +1,13 @@
+agent-code
+ai-memory-cli
 deepseek-tui
 deepseek-tui-cli
+dotslash
 himalaya
+iwe
+iwes
+omk
 rmux
 search-sessions
 sivtr
+toml-query

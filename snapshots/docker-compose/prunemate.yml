@@ -1,0 +1,53 @@
+name: prunemate
+services:
+    prunemate:
+        cpu_shares: 90
+        command: []
+        container_name: prunemate
+        deploy:
+            resources:
+                limits:
+                    memory: "270069137408"
+        environment:
+            PRUNEMATE_TIME_24H: "true"
+            PRUNEMATE_TZ: Asia/Shanghai
+        hostname: prunemate
+        image: anoniemerd/prunemate:latest
+        networks:
+            default: null
+        ports:
+            - mode: ingress
+              target: 8080
+              published: "7676"
+              protocol: tcp
+        restart: unless-stopped
+        volumes:
+            - type: bind
+              source: /var/run/docker.sock
+              target: /var/run/docker.sock
+              bind:
+                create_host_path: true
+            - type: bind
+              source: /DATA/AppData/big-bear-dockge/stacks/prunemate/logs
+              target: /var/log
+              bind:
+                create_host_path: true
+            - type: bind
+              source: /DATA/AppData/big-bear-dockge/stacks/prunemate/config
+              target: /config
+              bind:
+                create_host_path: true
+networks:
+    default:
+        name: prunemate_default
+x-casaos:
+    author: self
+    category: self
+    hostname: ""
+    icon: ""
+    index: /
+    is_uncontrolled: false
+    port_map: "7676"
+    scheme: http
+    title:
+        custom: prunemate

@@ -1,0 +1,90 @@
+name: big-bear-linkwarden
+services:
+    linkwarden:
+        cpu_shares: 90
+        command: []
+        container_name: big-bear-linkwarden
+        deploy:
+            resources:
+                limits:
+                    memory: "270069137408"
+        environment:
+            DATABASE_URL: postgresql://casaos:casaospassword@big-bear-linkwarden-db:5432/big-bear-linkwarden
+            LLM_BASE_URL: http://192.168.0.14:11435/v1
+            LLM_MODEL: qwen3.5:35b
+            LLM_PROVIDER: ollama
+            NEXT_PUBLIC_DISABLE_REGISTRATION: ""
+            NEXTAUTH_SECRET: 7e2d8797-dc20-422a-9a68-44b958bd33c0
+            NEXTAUTH_URL: http://localhost/api/v1/auth
+        hostname: big-bear-linkwarden
+        image: ghcr.io/linkwarden/linkwarden:v2.13.5
+        labels:
+            icon: https://cdn.jsdelivr.net/gh/selfhst/icons/png/linkwarden.png
+        networks:
+            linkwarden_network: null
+        ports:
+            - mode: ingress
+              target: 3000
+              published: "3000"
+              protocol: tcp
+        restart: unless-stopped
+        volumes:
+            - type: bind
+              source: /DATA/AppData/big-bear-linkwarden/data/linkwarden
+              target: /data/data
+              bind:
+                create_host_path: true
+    linkwarden-db:
+        cpu_shares: 90
+        command: []
+        container_name: big-bear-linkwarden-db
+        deploy:
+            resources:
+                limits:
+                    memory: "270069137408"
+        environment:
+            POSTGRES_DB: big-bear-linkwarden
+            POSTGRES_PASSWORD: casaospassword
+            POSTGRES_USER: casaos
+        hostname: big-bear-linkwarden-db
+        image: postgres:16
+        labels:
+            icon: https://cdn.jsdelivr.net/gh/selfhst/icons/png/linkwarden.png
+        networks:
+            linkwarden_network: null
+        restart: unless-stopped
+        volumes:
+            - type: bind
+              source: /DATA/AppData/big-bear-linkwarden/data/postgres
+              target: /var/lib/postgresql/data
+              bind:
+                create_host_path: true
+networks:
+    default:
+        name: big-bear-linkwarden_default
+    linkwarden_network:
+        name: big-bear-linkwarden_linkwarden_network
+        driver: bridge
+x-casaos:
+    architectures:
+        - amd64
+        - arm64
+    author: BigBearTechWorld
+    category: BigBearCasaOS
+    description:
+        en_us: ⚡️⚡️⚡️Self-hosted collaborative bookmark manager to collect, organize, and preserve webpages and articles.
+    developer: linkwarden
+    hostname: ""
+    icon: https://cdn.jsdelivr.net/gh/selfhst/icons/png/linkwarden.png
+    index: /
+    is_uncontrolled: false
+    main: linkwarden
+    port_map: "3000"
+    scheme: http
+    store_app_id: big-bear-linkwarden
+    tagline:
+        en_us: Linkwarden
+    thumbnail: ""
+    title:
+        custom: ""
+        en_us: Linkwarden

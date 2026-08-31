@@ -1,12 +1,12 @@
 ansible
 apache2-utils
-apm
 apptainer
 aptitude
 apt-transport-https
 aria2
 arp-scan
 at
+at-spi2-core
 attr
 autoconf
 autocutsel
@@ -185,7 +185,9 @@ libapache2-mod-php5.6
 libasound2t64
 libatk1.0-0t64
 libatk-bridge2.0-0t64
+libatomic1
 libatspi2.0-0t64
+libatspi2.0-dev
 libattr1-dev
 libavif16
 libblas-dev
@@ -193,6 +195,7 @@ libbz2-1.0
 libbz2-dev
 libc6-dev
 libcairo2
+libcairo2-dev
 libcairo-gobject2
 libcap2
 libc-ares-dev
@@ -264,12 +267,14 @@ libopenmpi-dev
 libopus0
 libpam0g-dev
 libpango-1.0-0
+libpango1.0-dev
 libpangocairo-1.0-0
 libpcap-dev
 libpcre3
 libpcre3-dev
 libpng16-16t64
 libpng-dev
+libportaudio2
 libpq5
 libpq-dev
 libprotobuf-c-dev
@@ -278,6 +283,7 @@ libsasl2-2
 libsasl2-dev
 libseccomp-dev
 libsecret-1-0
+libsndfile1
 libsqlite3-dev
 libssl-dev
 libsubid-dev
@@ -438,6 +444,9 @@ python3-pip
 python3-pyqt5
 python3-pyqt5.qtopengl
 python3-requests
+python3-tk
+python3-venv
+python3-yaml
 qemu-system-x86
 qrencode
 ranger
@@ -454,9 +463,9 @@ ruby-bundler
 ruby-dev
 rustup
 samba
+scrot
 shim-signed
 silversearcher-ag
-sl
 smartmontools
 socat
 software-properties-common
@@ -476,6 +485,7 @@ tcpdump
 tcsh
 terminator
 tesseract-ocr
+tesseract-ocr-chi-sim
 tesseract-ocr-eng
 tex-common
 texlive
@@ -498,6 +508,7 @@ ubuntu-server
 ubuntu-server-minimal
 ubuntu-standard
 udevil
+ufw
 uidmap
 unzip
 util-linux
@@ -516,6 +527,8 @@ wmctrl
 wolframscript
 wpasupplicant
 wsdd2
+x11-utils
+x11-xserver-utils
 x2goserver
 x2goserver-xsession
 xclip

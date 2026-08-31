@@ -1,0 +1,59 @@
+name: big-bear-ollama-nvidia
+services:
+    big-bear-ollama-nvidia:
+        cpu_shares: 90
+        container_name: big-bear-ollama-nvidia
+        deploy:
+            resources:
+                limits:
+                    memory: "270069137408"
+                reservations:
+                    devices:
+                        - capabilities:
+                            - gpu
+                          driver: nvidia
+                          count: -1
+        hostname: big-bear-ollama-nvidia
+        image: ollama/ollama:latest
+        labels:
+            icon: https://cdn.jsdelivr.net/gh/selfhst/icons/png/ollama.png
+        networks:
+            default: null
+        ports:
+            - mode: ingress
+              target: 11434
+              published: "11435"
+              protocol: tcp
+        restart: unless-stopped
+        volumes:
+            - type: bind
+              source: /mnt/d1/ollama
+              target: /root/.ollama
+              bind:
+                create_host_path: true
+networks:
+    default:
+        name: big-bear-ollama-nvidia_default
+x-casaos:
+    architectures:
+        - amd64
+        - arm64
+    author: BigBearTechWorld
+    category: BigBearCasaOS
+    description:
+        en_us: Get up and running with Llama 3, Mistral, Gemma, and other large language models.
+    developer: ollama
+    hostname: ""
+    icon: https://cdn.jsdelivr.net/gh/selfhst/icons/png/ollama.png
+    index: /
+    is_uncontrolled: false
+    main: big-bear-ollama-nvidia
+    port_map: "11435"
+    scheme: http
+    store_app_id: big-bear-ollama-nvidia
+    tagline:
+        en_us: LLMs inference server with OpenAI compatible API
+    thumbnail: ""
+    title:
+        custom: ""
+        en_us: Ollama - NVIDIA

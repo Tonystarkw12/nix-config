@@ -1,0 +1,15 @@
+7za	v0.0.1
+aider	v0.86.0
+bottom	v0.10.2
+codex	v0.86.0
+exa	v0.0.1
+fzf	v0.65.0
+miniconda	v3.11.0+23.11.0-2
+node	v22.21.1
+nushell	v0.109.1
+pandoc	v3.1.11
+qrencode	v0.0.1
+rumdl	v0.1.25
+starship	v1.22.1
+xsv	v0.13.0
+yq	v4.50.1

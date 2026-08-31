@@ -1,0 +1,49 @@
+name: ollama-webui
+services:
+    open-webui:
+        cpu_shares: 90
+        command: []
+        container_name: 1Panel-ollama-webui-BLS3
+        deploy:
+            resources:
+                limits:
+                    cpus: "0"
+                    memory: "270069137408"
+        environment:
+            OLLAMA_BASE_URL: http://192.168.0.14:11434
+            WEBUI_SECRET_KEY: ollama_jDHfMj
+        hostname: 1Panel-ollama-webui-BLS3
+        image: ghcr.io/open-webui/open-webui:latest
+        labels:
+            createdBy: Apps
+        networks:
+            1panel-network: null
+        ports:
+            - mode: ingress
+              target: 8080
+              published: "3059"
+              protocol: tcp
+        restart: always
+        volumes:
+            - type: bind
+              source: /mnt/d1/tony/1panel/1panel/apps/ollama-webui/ollama-webui/data
+              target: /app/backend/data
+              bind:
+                create_host_path: true
+networks:
+    1panel-network:
+        name: 1panel-network
+        external: true
+    default:
+        name: ollama-webui_default
+x-casaos:
+    author: self
+    category: self
+    hostname: ""
+    icon: ""
+    index: /
+    is_uncontrolled: false
+    port_map: "3059"
+    scheme: http
+    title:
+        custom: openwebui

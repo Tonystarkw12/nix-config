@@ -1,0 +1,27 @@
+version: "3.8"
+services:
+  hindsight:
+    image: ghcr.io/vectorize-io/hindsight:latest
+    container_name: hindsight
+    restart: unless-stopped
+    ports:
+      - 8888:8888
+      - 9999:9999
+    environment:
+      - HINDSIGHT_API_LLM_BASE_URL=http://192.168.0.14:11434/v1
+      - HINDSIGHT_API_LLM_MODEL=gemma4:e4b
+      - HINDSIGHT_API_LLM_API_KEY=ollama-no-key-required
+      # Hugging Face 国内镜像加速
+      - HF_ENDPOINT=https://hf-mirror.com
+      # 可选：Hugging Face Hub 镜像（某些模型库可能使用）
+      - HUGGINGFACE_HUB_CACHE=/home/hindsight/.cache/huggingface
+      # Models preloaded in persistent cache; disable unsafe concurrent Hub checks.
+      - HF_HUB_OFFLINE=1
+      - TRANSFORMERS_OFFLINE=1
+    volumes:
+      - /home/tony/.hindsight-docker:/home/hindsight/.pg0
+      # 可选：持久化 Hugging Face 缓存，避免重复下载
+      - hindsight_hf_cache:/home/hindsight/.cache/huggingface
+volumes:
+  hindsight_hf_cache: null
+networks: {}

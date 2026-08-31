@@ -1,0 +1,2 @@
+omniroute.desktop
+stacer.desktop

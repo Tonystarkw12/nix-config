@@ -1,0 +1,98 @@
+name: big-bear-portracker
+services:
+    big-bear-portracker:
+        container_name: big-bear-portracker
+        environment:
+            CACHE_TIMEOUT_MS: "30000"
+            DATABASE_PATH: /data/portracker.db
+            DEBUG: "false"
+            DISABLE_CACHE: "false"
+            INCLUDE_UDP: "false"
+            PORT: "4999"
+            TRUSTED_LOCAL_EMAIL: your@email.com
+        image: mostafawahied/portracker:1.3
+        labels:
+            icon: https://cdn.jsdelivr.net/gh/selfhst/icons/png/portracker.png
+        networks:
+            default: null
+        ports:
+            - mode: ingress
+              target: 4999
+              published: "4999"
+              protocol: tcp
+        restart: unless-stopped
+        volumes:
+            - type: bind
+              source: /DATA/AppData/$AppID/data
+              target: /data
+              bind:
+                create_host_path: true
+            - type: bind
+              source: /var/run/docker.sock
+              target: /var/run/docker.sock
+              bind:
+                create_host_path: true
+        x-casaos:
+            envs:
+                - container: PORT
+                  description:
+                    en_us: 'Container Variable: PORT'
+                - container: DATABASE_PATH
+                  description:
+                    en_us: 'Container Variable: DATABASE_PATH'
+                - container: TRUSTED_LOCAL_EMAIL
+                  description:
+                    en_us: 'Container Variable: TRUSTED_LOCAL_EMAIL'
+                - container: CACHE_TIMEOUT_MS
+                  description:
+                    en_us: 'Container Variable: CACHE_TIMEOUT_MS'
+                - container: DISABLE_CACHE
+                  description:
+                    en_us: 'Container Variable: DISABLE_CACHE'
+                - container: INCLUDE_UDP
+                  description:
+                    en_us: 'Container Variable: INCLUDE_UDP'
+                - container: DEBUG
+                  description:
+                    en_us: 'Container Variable: DEBUG'
+            ports:
+                - container: "4999"
+                  description:
+                    en_us: 'Container Port: 4999'
+            volumes:
+                - container: /data
+                  description:
+                    en_us: 'Container Path: /data'
+                - container: /var/run/docker.sock
+                  description:
+                    en_us: 'Container Path: /var/run/docker.sock'
+networks:
+    default:
+        name: big-bear-portracker_default
+x-casaos:
+    architectures:
+        - amd64
+        - arm64
+    author: BigBearTechWorld
+    category: BigBearCasaOS
+    description:
+        en_us: A self-hosted, real-time port monitoring and discovery tool that automatically discovers and maps network services across systems.
+    developer: Mostafa-Wahied
+    icon: https://cdn.jsdelivr.net/gh/selfhst/icons/png/portracker.png
+    is_uncontrolled: false
+    main: big-bear-portracker
+    port_map: "4999"
+    screenshot_link:
+        - https://cdn.jsdelivr.net/gh/bigbeartechworld/big-bear-universal-apps@main/apps/portracker/screenshots/screenshot-1.png
+        - https://cdn.jsdelivr.net/gh/bigbeartechworld/big-bear-universal-apps@main/apps/portracker/screenshots/screenshot-2.png
+        - https://cdn.jsdelivr.net/gh/bigbeartechworld/big-bear-universal-apps@main/apps/portracker/screenshots/screenshot-3.png
+        - https://cdn.jsdelivr.net/gh/bigbeartechworld/big-bear-universal-apps@main/apps/portracker/screenshots/screenshot-4.png
+    store_app_id: big-bear-portracker
+    tagline:
+        en_us: Real-time Port Monitoring Tool
+    thumbnail: ""
+    tips:
+        before_install:
+            en_us: "Portracker is a self-hosted port monitoring tool that automatically discovers network services.\n                \nRead this before installing: https://community.bigbeartechworld.com/t/added-portracker-to-bigbearcasaos/5003?u=dragonfire1119"
+    title:
+        en_us: Portracker

@@ -2,9 +2,9 @@
   description = "Tony's Home Manager configuration";
 
   inputs = {
-    nixpkgs.url = "github:NixOS/nixpkgs/nixos-unstable";
+    nixpkgs.url = "git+https://ghproxy.201014.xyz/https://github.com/NixOS/nixpkgs.git?ref=nixos-unstable";
     home-manager = {
-      url = "github:nix-community/home-manager";
+      url = "git+https://ghproxy.201014.xyz/https://github.com/nix-community/home-manager.git";
       inputs.nixpkgs.follows = "nixpkgs";
     };
   };

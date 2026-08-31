@@ -1,0 +1,22 @@
+1Panel-neo4j-yhsj	neo4j:5.26.21	Up 7 hours
+1Panel-new-api-3H6h	bacbbfbed64b	Up 4 days
+aiyuelo-nginx	nginx:alpine	Restarting (1) 37 seconds ago
+big-bear-dozzle	amir20/dozzle:v9.0.2	Up 4 days
+big-bear-linkwarden-db	postgres:16	Up 4 days
+big-bear-linkwarden	ghcr.io/linkwarden/linkwarden:v2.13.5	Up 4 days (healthy)
+big-bear-ollama-nvidia	ollama/ollama:latest	Up 42 hours
+cloudflared-tunnel	cloudflare/cloudflared:latest	Up 4 days
+gitea	gitea/gitea:1.23.0-rc0-rootless	Up 4 days
+hindsight	ghcr.io/vectorize-io/hindsight:latest	Up 42 hours
+postgresql	postgres:17.4	Up 4 days
+prunemate	anoniemerd/prunemate:latest	Up 4 days
+sun-panel	hslr/sun-panel:latest	Up 4 days
+watchtower	containrrr/watchtower	Up 3 days (healthy)
+weave-router-postgres-1	postgres:15-alpine	Up 19 hours (healthy)
+weave-router-pubsub-emulator-1	weave-pubsub-emulator:local	Up 19 hours (healthy)
+weave-router-server-1	weave-router-server	Up 17 hours
+WeKnora-app	wechatopenai/weknora-app:latest	Up 4 days (healthy)
+WeKnora-docreader	wechatopenai/weknora-docreader:latest	Up 4 days (healthy)
+WeKnora-frontend	wechatopenai/weknora-ui:latest	Up 4 days
+WeKnora-postgres	paradedb/paradedb:v0.21.4-pg17	Up 4 days (healthy)
+WeKnora-redis	redis:7.0-alpine	Up 4 days

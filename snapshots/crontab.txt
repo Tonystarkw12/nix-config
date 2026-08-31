@@ -1,0 +1,16 @@
+0 0 * * * /home/tony/scripts/bashscripts/backup.sh
+50 7 * * * /bin/bash -c 'p=$(pgrep -f "^/bin/bash /home/tony/scripts/bashscripts/backup.sh$"); if [ -n "$p" ]; then pkill -TERM -P "$p"; kill "$p"; echo "$(date "+%F %T") backup cutoff: killed pid=$p" >> /home/tony/logs/backup_cron.log; else echo "$(date "+%F %T") backup cutoff: none running" >> /home/tony/logs/backup_cron.log; fi'
+0 2 * * * /home/tony/.local/bin/index-git-repos.sh
+0 3 * * * /home/tony/scripts/bashscripts/backup-appdata.sh
+30 2 * * * /home/tony/.local/bin/auto-git-push.sh
+50 0 * * * /home/tony/scripts/bashscripts/docker-db-dump.sh
+30 4 * * 0 /home/tony/.linuxbrew/bin/flock -n /tmp/search-sessions-index.lock /bin/sh -c '/home/tony/.bun/bin/bun /home/tony/.claude/skills/search-sessions/Tools/BuildCorpus.ts && /home/tony/.bun/bin/qmd --index session-corpus update && /home/tony/.bun/bin/qmd --index session-corpus embed' >> /home/tony/.cache/search-sessions/update.log 2>&1
+0 9 * * * /usr/bin/flock -n /tmp/qwen-nmr-monitor.lock /home/tony/pp2label/training/monitor_qwen3_5_27b_nmr.py >> /home/tony/LLaMA-Factory/saves/qwen3_5-27b/nmr/monitor.log 2>&1
+0 10 * * 6,0 /usr/bin/flock -n /tmp/thu-meeting-booker.lock /home/tony/thu-meeting-booker/run_booking.sh >> /home/tony/thu-meeting-booker/booking.log 2>&1
+30 3 * * 0 /home/tony/cleanup-junk.sh
+35 8 * * 1-5 /usr/bin/flock -n /tmp/tradingagents-etf-signal.lock /home/tony/.local/share/mamba/envs/quant_env/bin/python /home/tony/code/business/TradingAgents-CN/scripts/email_etf_signal.py >> /home/tony/code/business/TradingAgents-CN/logs/etf_signal_cron.log 2>&1
+0 4 * * 0 /usr/bin/flock -n /tmp/zotero-sync.lock /home/tony/.local/bin/zotero-weekly-sync.sh >> /home/tony/.cache/zotero-sync/cron.log 2>&1
+0 20 * * 4 /usr/bin/flock -n /tmp/upload-groupmeeting-pptx-thu.lock /home/tony/.local/bin/upload-groupmeeting-pptx-thursday.sh >> /home/tony/.cache/upload-groupmeeting-pptx-thursday.log 2>&1
+*/3 * * * * /usr/bin/flock -n /tmp/disk-util-alert.lock /home/tony/.local/bin/disk-util-alert.sh
+*/10 * * * * /home/tony/scripts/cleanup-mempalace.sh
+10 8 * * * /home/tony/scripts/bashscripts/pkg-health-audit.sh

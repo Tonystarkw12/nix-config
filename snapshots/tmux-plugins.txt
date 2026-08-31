@@ -1,0 +1,13 @@
+tmux
+tmux-better-mouse-mode
+tmux-continuum
+tmux-cpu
+tmux-net-speed
+tmux-open
+tmux-resurrect
+tmux-sensible
+tmux-sidebar
+tmux-urlview
+tmux-weather
+tmux-yank
+tpm
