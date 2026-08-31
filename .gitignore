@@ -1,8 +1,9 @@
-# IDE / 编辑器
+# IDE / 编辑器 / 工具索引
 .codegraph/
 .cursor/
 .spec-workflow/
 .mimocode/
+.repowise/
 
 # 备份
 *.bak.*
