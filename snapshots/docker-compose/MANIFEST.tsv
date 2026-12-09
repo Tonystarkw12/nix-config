@@ -1,0 +1,9 @@
+big-bear-linkwarden	/var/lib/casaos/apps/big-bear-linkwarden/docker-compose.yml	big-bear-linkwarden.yml
+cloudflared-tunnel	/DATA/AppData/big-bear-dockge/stacks/cloudflared-tunnel/compose.yaml	cloudflared-tunnel.yml
+hindsight	/home/tony/hindsight-export/docker-compose.yaml	hindsight.yml
+nmragent	/home/tony/NMRagent/docker/docker-compose.yml	nmragent.yml
+prunemate	/DATA/AppData/big-bear-dockge/stacks/prunemate/compose.yaml	prunemate.yml
+sun-panel	/var/lib/casaos/apps/sun-panel/docker-compose.yml	sun-panel.yml
+trae2api-cn	/home/tony/Trae2api-cn/docker-compose.yml	trae2api-cn.yml
+weknora	/home/tony/code/ai-agents/WeKnora/docker-compose.yml	weknora__01-docker-compose.yml
+weknora	/home/tony/WeKnora/docker-compose.yml	weknora__02-docker-compose.yml

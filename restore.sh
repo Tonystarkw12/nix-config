@@ -21,14 +21,19 @@ RED='\033[0;31m'; GREEN='\033[0;32m'; YELLOW='\033[1;33m'; CYAN='\033[0;36m'; NC
 DRY_RUN=false
 ONLY=""
 SKIP=""
+FAILURES=0
 
 # ── 参数解析 ──
 while [[ $# -gt 0 ]]; do
   case "$1" in
     --dry-run) DRY_RUN=true; shift ;;
-    --only)    ONLY="$2"; shift 2 ;;
-    --skip)    SKIP="$2"; shift 2 ;;
-    *)         echo "未知参数: $1"; exit 1 ;;
+    --only)
+      [[ $# -ge 2 && -n "$2" && "$2" != --* ]] || { echo "--only 缺少阶段名" >&2; exit 2; }
+      ONLY="$2"; shift 2 ;;
+    --skip)
+      [[ $# -ge 2 && -n "$2" && "$2" != --* ]] || { echo "--skip 缺少阶段名" >&2; exit 2; }
+      SKIP="$2"; shift 2 ;;
+    *)         echo "未知参数: $1" >&2; exit 2 ;;
   esac
 done
 
@@ -37,8 +42,15 @@ run() {
     echo -e "${YELLOW}[dry-run]${NC} $*"
   else
     echo -e "${CYAN}>>>${NC} $*"
-    eval "$@"
+    if eval "$@"; then
+      return 0
+    else
+      local rc=$?
+      FAILURES=$((FAILURES + 1))
+      echo -e "${RED}✗ 命令失败 (exit $rc): $*${NC}" >&2
+    fi
   fi
+  return 0
 }
 
 should_run() {
@@ -57,7 +69,7 @@ log_step() {
 # 1. Nix / Home Manager (核心, 必跑)
 # ============================================================
 if should_run nix; then
-  log_step "1/8 Nix Home Manager"
+  log_step "1/13 Nix Home Manager"
   if ! command -v home-manager &>/dev/null; then
     echo -e "${RED}home-manager 未安装, 请先安装:${NC}"
     echo "  https://nix-community.github.io/home-manager/"
@@ -71,7 +83,7 @@ fi
 # 2. APT 手动包 (需要 sudo)
 # ============================================================
 if should_run apt; then
-  log_step "2/8 APT 手动包"
+  log_step "2/13 APT 手动包"
   if [[ -f snapshots/apt-manual.txt ]]; then
     # 过滤掉已经由 nix 管理的包, 避免冲突
     NIX_MANAGED="git curl wget vim neovim tmux zsh jq ripgrep fd bat eza fzf htop btop"
@@ -98,7 +110,7 @@ fi
 # 3. Pip 全局包
 # ============================================================
 if should_run pip; then
-  log_step "3/8 Pip 全局包"
+  log_step "3/13 Pip 全局包"
   if [[ -f snapshots/pip-freeze.txt ]]; then
     # 排除 editable (-e) 安装, 那些需要单独处理
     GREP_PIP=$(command -v rg || command -v grep)
@@ -116,7 +128,7 @@ fi
 # 4. Pipx 包
 # ============================================================
 if should_run pipx; then
-  log_step "4/8 Pipx 包"
+  log_step "4/13 Pipx 包"
   if [[ -f snapshots/pipx.txt ]] && command -v pipx &>/dev/null; then
     while read -r line; do
       [[ -z "$line" ]] && continue
@@ -135,7 +147,7 @@ fi
 # 5. npm 全局包
 # ============================================================
 if should_run npm; then
-  log_step "5/8 npm 全局包"
+  log_step "5/13 npm 全局包"
   if [[ -f snapshots/npm-global.txt ]]; then
     while read -r line; do
       [[ -z "$line" ]] && continue
@@ -155,7 +167,7 @@ fi
 # 6. pnpm + bun 全局包
 # ============================================================
 if should_run pnpm; then
-  log_step "6/8 pnpm & bun 全局包"
+  log_step "6/13 pnpm & bun 全局包"
   # pnpm
   if [[ -f snapshots/pnpm.txt ]] && command -v pnpm &>/dev/null; then
     PNPM_PKGS=$(cat snapshots/pnpm.txt | tr '\n' ' ')
@@ -184,7 +196,7 @@ fi
 # 7. Cargo + Go 全局包
 # ============================================================
 if should_run cargo; then
-  log_step "7/8 Cargo & Go 全局包"
+  log_step "7/13 Cargo & Go 全局包"
   # cargo
   if [[ -f snapshots/cargo.txt ]] && command -v cargo &>/dev/null; then
     while read -r pkg; do
@@ -214,7 +226,7 @@ fi
 # 8. Snap / Gem / Nvm / Mise / Uv / 本地二进制
 # ============================================================
 if should_run snap; then
-  log_step "8/11 Snap 包"
+  log_step "8/13 Snap 包"
   if [[ -f snapshots/snap.txt ]] && command -v snap &>/dev/null; then
     while read -r pkg; do
       [[ -z "$pkg" ]] && continue
@@ -227,7 +239,7 @@ if should_run snap; then
 fi
 
 if should_run gem; then
-  log_step "9/11 Ruby Gems"
+  log_step "9/13 Ruby Gems"
   if [[ -f snapshots/gem.txt ]] && command -v gem &>/dev/null; then
     while read -r pkg; do
       [[ -z "$pkg" ]] && continue
@@ -240,7 +252,7 @@ if should_run gem; then
 fi
 
 if should_run nvm; then
-  log_step "10/11 nvm Node 版本"
+  log_step "10/13 nvm Node 版本"
   export NVM_DIR="${NVM_DIR:-$HOME/.nvm}"
   if [[ -f snapshots/nvm-versions.txt ]] && [ -s "$NVM_DIR/nvm.sh" ]; then
     . "$NVM_DIR/nvm.sh" 2>/dev/null
@@ -255,7 +267,7 @@ if should_run nvm; then
 fi
 
 if should_run mise; then
-  log_step "11/11 mise 工具链"
+  log_step "11/13 mise 工具链"
   if [[ -f snapshots/mise.txt ]] && command -v mise &>/dev/null; then
     while read -r line; do
       [[ -z "$line" ]] && continue
@@ -291,7 +303,7 @@ fi
 # 12. DuckDB + uv python
 # ============================================================
 if should_run duckdb; then
-  log_step "12/13 DuckDB"
+  log_step "12/13 DuckDB + uv python"
   if [[ -f snapshots/duckdb.txt ]]; then
     while read -r ver; do
       [[ -z "$ver" ]] && continue
@@ -350,5 +362,15 @@ fi
 # 完成
 # ============================================================
 echo ""
-echo -e "${GREEN}━━━ 还原完成 ━━━${NC}"
+if $DRY_RUN; then
+  echo -e "${CYAN}━━━ dry-run 完成, 未执行安装 ━━━${NC}"
+elif [[ $FAILURES -gt 0 ]]; then
+  echo -e "${RED}━━━ 还原结束: $FAILURES 个命令失败 ━━━${NC}" >&2
+else
+  echo -e "${GREEN}━━━ 还原完成: 0 个命令失败 ━━━${NC}"
+fi
 echo "验证: bash verify.sh"
+if [[ $FAILURES -gt 0 ]]; then
+  exit 1
+fi
+exit 0

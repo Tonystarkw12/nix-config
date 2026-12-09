@@ -1,4 +1,4 @@
-name: /home/tony/nix-config/snapshots/frozen
+name: frozen
 channels:
   - https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/pro
   - https://mirrors.tuna.tsinghua.edu.cn/anaconda/pkgs/r
@@ -12,4 +12,3 @@ channels:
   - /workspace/conda/output
   - schrodinger
   - conda-forge
-prefix: /home/tony/nix-config/snapshots/frozen

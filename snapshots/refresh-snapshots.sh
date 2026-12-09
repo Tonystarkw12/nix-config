@@ -246,22 +246,10 @@ for obj in data:
   docker volume ls --format '{{.Name}}' 2>/dev/null | sort -u > docker-volumes.txt || true
 
   # 备份所有 compose 文件到 snapshots/docker-compose/
+  # 单文件保持 <project>.yml; 多文件按顺序加序号, 并生成来源清单。
   echo "    备份 compose 文件..."
-  mkdir -p docker-compose
-  # 逐行读取 compose 项目, 用 sudo 备份 root 所有的文件
-  while IFS=$'\t' read -r proj comp _; do
-    for f in ${comp//,/ }; do
-      [ -f "$f" ] || continue
-      safe_name="${proj//\//_}"
-      safe_name="${safe_name// /_}"
-      if [ -r "$f" ]; then
-        cp "$f" "docker-compose/${safe_name}.yml" 2>/dev/null && echo "    $f -> docker-compose/${safe_name}.yml"
-      else
-        sudo cp "$f" "docker-compose/${safe_name}.yml" 2>/dev/null && sudo chown "$(id -u):$(id -g)" "docker-compose/${safe_name}.yml" && echo "    $f -> docker-compose/${safe_name}.yml (sudo)"
-      fi
-    done
-  done < docker-compose-projects.txt || true
-  echo "    已备份 $(ls docker-compose/*.yml 2>/dev/null | wc -l) 个 compose 文件"
+  bash ../_tools/backup-compose.sh docker-compose-projects.txt docker-compose
+  echo "    已备份 $(find docker-compose -maxdepth 1 -type f -name '*.yml' | wc -l) 个 compose 文件"
 else
   echo "    docker 未安装或 daemon 未运行, 跳过"
 fi
@@ -339,12 +327,20 @@ if [[ "${1:-}" == "--conda-yaml" ]]; then
   mkdir -p conda
 
   # conda env list 输出格式: name path  或  path path
-  # 用 -p <path> 导出, 环境名从路径提取
+  # 用 -p <path> 导出, 环境名从路径提取。prefix 属于源机器路径, 不写入可迁移快照。
   conda env list 2>/dev/null | awk 'NR>2 && $NF!="" && $NF!="#" {print $NF}' | while read -r env_path; do
     [[ -z "$env_path" ]] && continue
     env_name=$(basename "$env_path")
+    tmp=$(mktemp "conda/.${env_name}.yaml.XXXXXX")
     echo "    $env_name"
-    conda env export -p "$env_path" --no-builds > "conda/${env_name}.yaml" 2>/dev/null || true
+    if conda env export -p "$env_path" --no-builds > "$tmp" 2>/dev/null && [[ -s "$tmp" ]]; then
+      # 只改元数据; channels/dependencies 保持 conda 原始导出。
+      sed -i -e '/^prefix:/d' -e "s|^name:.*|name: ${env_name}|" "$tmp"
+      mv "$tmp" "conda/${env_name}.yaml"
+    else
+      rm -f "$tmp"
+      echo "    $env_name 导出失败, 保留旧快照" >&2
+    fi
   done
 
   echo "    完成: $(ls conda/*.yaml 2>/dev/null | wc -l) 个 YAML"

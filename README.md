@@ -11,9 +11,15 @@
 
 单台 Ubuntu 服务器（x86_64-linux）的完整软件环境备份仓：
 
-- **Declarative 层**：`flake.nix` + `home.nix` 声明式管理 nix 包与 dotfiles（§A–§K 全量清单）
-- **快照层**：`snapshots/` 记录 nix 覆盖不到的一切 —— apt/brew/pip/npm/cargo/conda… 共 40+ 来源、4500+ 条记录、140 份 conda 环境 YAML
-- **还原层**：`restore.sh` 一键重放、`verify.sh` 与快照对账、`package-mapping.md` 记录非 nix 包 → nixpkgs 的迁移映射
+- **声明式层**：`flake.nix` + `home.nix` 声明式管理 Nix 包与 shell 程序（§A–§D 生效，§E–§K 为注释形式的历史清单）
+- **快照层**：`snapshots/` 记录 Nix 覆盖不到的一切 —— apt/brew/pip/npm/cargo/conda… 共 40+ 来源、140 份 conda 环境 YAML
+- **还原层**：`restore.sh` 一键重放、`verify.sh` 与快照对账、`package-mapping.md` 记录非 Nix 包 → nixpkgs 的迁移映射
+
+## Agent 入口
+
+- `AGENTS.md`：任务路由与安全边界
+- `CONTEXT.md`：采集、还原、对账流程与检查
+- `_shared/project-rules.md`：路径约定、已知限制与快照规范
 
 ## 一键还原
 
@@ -21,30 +27,47 @@
 git clone https://github.com/Tonystarkw12/nix-config.git ~/nix-config
 cd ~/nix-config
 bash restore.sh              # 全量还原
-bash restore.sh --dry-run    # 预览不执行
+bash restore.sh --dry-run    # 预览不执行；真实还原有失败时退出码为 1
 bash restore.sh --only nix   # 只跑 nix 部分
 bash restore.sh --skip conda # 跳过 conda (慢, 140 env)
 ```
 
 ## 验证环境
 
+`verify.sh` 比较规范化后的成员与版本，不再只比较行数。结果分为 `match`、`fail`、`extra`、`manual`：
+
+- 缺失或版本不一致：退出码 1。
+- 额外项、editable 包、Go 包名/二进制名映射等需人工核对：退出码 0，但会明确标注。
+- `conda-envs.txt` 混有名称、路径和重复 `base`，当前会标为 `manual`；`mamba-envs.txt` 若只含路径也会要求重新采集，不把名称与路径混合比较。
+
 ```bash
-bash verify.sh               # 对比当前环境与快照差异
+bash verify.sh               # 内容级对账：成员、版本、路径规范化
+python3 -I _tools/verify_env.py --only pip   # 只查指定来源，可重复 --only
+python3 -I _tools/test_verify_env.py         # 离线测试，不读取真实环境
 ```
 
 ## 目录结构
 
 ```
 nix-config/
+├── AGENTS.md              # Agent 入口（路由）
+├── CONTEXT.md             # 采集 / 还原 / 对账契约
+├── _shared/
+│   └── project-rules.md   # 项目规则与已知限制
+├── _tools/
+│   ├── check_links.py     # 文档链接与输入路径检查
+│   ├── verify_env.py      # 内容级环境对账
+│   ├── test_verify_env.py # 对账离线测试
+│   └── backup-compose.sh  # compose 多文件备份
 ├── flake.nix              # Flake 入口 (nixpkgs unstable + home-manager)
-├── home.nix               # Home Manager 主配置 (§A-§K 全量清单)
+├── home.nix               # Home Manager 主配置 (§A-§D 生效，§E-§K 历史清单)
 ├── restore.sh             # 一键还原脚本
 ├── verify.sh              # 环境验证脚本
 ├── package-mapping.md     # 非 nix 包 → nixpkgs 迁移映射
 └── snapshots/
     ├── refresh-snapshots.sh   # 重新抓取脚本
     ├── conda/                 # 140 份 conda/mamba 环境 YAML
-    ├── docker-compose/        # docker-compose 项目 yml 备份
+    ├── docker-compose/        # compose 备份；多文件带序号，MANIFEST.tsv 记录顺序
     └── *.txt                  # 40+ 来源快照 (见下表)
 ```
 
@@ -87,13 +110,13 @@ home-manager switch --flake .#tony
 | § B | programs (git/zsh/bat/...) | Nix 管理 |
 | § C | home.packages CLI 工具 | Nix 管理 |
 | § D | Shell 别名 | 直接配置 |
-| § E | GUI / 服务 / CUDA / 驱动 | 注释清单 |
+| § E | 服务 / GUI / 驱动 / 系统层 | 注释清单 |
 | § F | Linuxbrew 完整清单 | 注释清单 |
 | § G | pip 全局包 | 注释清单 |
 | § H | pipx 包 | 注释清单 |
 | § I | npm 全局包 | 注释清单 |
 | § J | cargo install 包 | 注释清单 |
-| § K | conda/mamba 环境 | 注释清单 |
+| § K | conda/mamba 环境 | 注释清单；YAML 在 `snapshots/conda/` |
 
 ## 维护
 
