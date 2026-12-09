@@ -7,6 +7,12 @@ RED='\033[0;31m'; GREEN='\033[0;32m'; YELLOW='\033[1;33m'; NC='\033[0m'
 
 miss=0
 
+echo "━━━ 加密环境变量自检 ━━"
+if ! python3 -I _tools/env_restore.py --check; then
+  echo -e "${RED}加密环境变量快照不可用${NC}" >&2
+  exit 1
+fi
+
 check_cmd() {
   if command -v "$1" &>/dev/null; then
     printf "${GREEN}✓${NC} %-20s %s\n" "$1" "$(${1} --version 2>/dev/null | head -1 || true)"

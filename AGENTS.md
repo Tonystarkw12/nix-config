@@ -10,6 +10,7 @@ Ubuntu `x86_64-linux` 服务器软件环境备份：Nix/Home Manager 声明式�
 | 刷新快照 | `CONTEXT.md`, `_shared/project-rules.md`, `snapshots/refresh-snapshots.sh` | `bash snapshots/refresh-snapshots.sh`；`--conda-yaml` 很慢 |
 | 还原环境 | `CONTEXT.md`, `_shared/project-rules.md`, `restore.sh` | 先 `bash restore.sh --dry-run`；真实还原须授权 |
 | 对账环境 | `CONTEXT.md`, `verify.sh` | `bash verify.sh`；内容级比较，缺失/版本不一致返回 1 |
+| 备份/还原环境变量 | `secrets/README.md`, `_shared/project-rules.md` | `python3 -I _tools/env_backup.py --allow-missing --verify`；私钥永不入库 |
 | 查包归属/迁移候选 | `package-mapping.md`, `snapshots/`, `home.nix` | 映射文档可能过时，以当前文件为准 |
 | 改文档/目录结构 | `_shared/project-rules.md` | `python3 -I _tools/check_links.py` |
 
@@ -19,6 +20,7 @@ Ubuntu `x86_64-linux` 服务器软件环境备份：Nix/Home Manager 声明式�
 - 保留未提交改动；不提交、不推送、不删除，除非明确要求。刷新/还原会写真实状态。
 - Repowise 管理段只读；Claude 入口 `.claude/CLAUDE.md` 仅为 `@../AGENTS.md`。
 - `CONTEXT.md` 说明采集→还原→对账；`_shared/project-rules.md` 保存稳定约束与已知问题。
+- 环境变量明文、age 私钥和解密加载文件永不入库；只允许公钥、允许列表与 `.age` 密文。
 
 <!-- Add your project instructions above or below the Repowise section. Repowise only updates the managed section between markers. -->
 

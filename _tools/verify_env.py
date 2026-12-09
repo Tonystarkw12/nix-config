@@ -146,7 +146,7 @@ NORMALIZERS = {
 CHECKS = [
     ("apt", "apt-manual.txt", ["apt-mark", "showmanual"], "plain"),
     ("brew formula", "brew-formula.txt", ["brew", "list", "--formula"], "plain"),
-    ("pip", "pip-freeze.txt", ["pip", "freeze"], "versioned"),
+    ("pip", "pip-freeze.txt", [sys.executable, "-m", "pip", "freeze"], "versioned"),
     ("pipx", "pipx.txt", ["pipx", "list", "--short"], "pairs"),
     ("npm", "npm-global.txt", ["npm", "list", "-g", "--depth=0", "--parseable"], "npm"),
     ("pnpm", "pnpm.txt", ["pnpm", "list", "-g", "--depth=0", "--parseable"], "pnpm"),

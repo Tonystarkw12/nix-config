@@ -28,8 +28,11 @@
 
 ## Verification semantics
 
-- `restore.sh` 统一 13 段编号；安装失败会累计并继续独立阶段，最终有失败返回 1，全部成功或跳过返回 0，参数错误返回 2。
+- `restore.sh` 统一 14 段编号；环境变量第 1 阶段失败即停止，后续安装失败会累计并继续独立阶段，最终有失败返回 1，全部成功或跳过返回 0，参数错误返回 2。
 - `verify.sh` 通过 `_tools/verify_env.py` 做内容级对账。缺失或版本不一致返回 1；额外项和人工核对项返回 0，但会明确标注。
+- `verify.sh` 先用 `_tools/env_restore.py --check` 校验 age 快照；损坏、缺密钥或允许列表漂移直接失败，不打印值。
+- 环境变量备份按 `secrets/environment.allowlist` 采集；明文、私钥和解密加载文件永不入库，只允许公钥、允许列表和 `.age` 密文提交。
+- 采集器不执行 shell；只解析静态赋值和受限 `$VAR` 展开。命令替换、条件分支和注释中的值不会猜取。
 - pip editable、Go 包名与二进制名映射属于人工核对项；`conda-envs.txt` 当前混有名称、路径和重复 `base`，需重新采集后才能自动对账。
 - 对账结果不是环境完全一致的证明；私有仓库、系统服务和文件内容不在自动比较范围内。
 
@@ -44,6 +47,8 @@
 
 - `bash -n restore.sh verify.sh snapshots/refresh-snapshots.sh` 检查 Shell 语法。
 - `python3 -I _tools/test_verify_env.py` 运行对账离线测试。
+- `python3 -I _tools/test_env.py` 运行环境变量离线测试。
+- `python3 -I _tools/env_restore.py --check` 校验正式密文，不写文件、不打印值。
 - `python3 -I _tools/check_links.py` 检查新增契约的链接与输入路径。
 - `bash _tools/backup-compose.sh <projects.tsv> <output-dir>` 可单独测试 compose 备份。
 - 环境验证命令具有只读性，但可能调用本机包管理器；不要为整理任务运行真实刷新或还原。

@@ -13,6 +13,7 @@
 
 - **声明式层**：`flake.nix` + `home.nix` 声明式管理 Nix 包与 shell 程序（§A–§D 生效，§E–§K 为注释形式的历史清单）
 - **快照层**：`snapshots/` 记录 Nix 覆盖不到的一切 —— apt/brew/pip/npm/cargo/conda… 共 40+ 来源、140 份 conda 环境 YAML
+- **加密环境层**：`secrets/environment.json.age` 保存允许列表内的环境变量，私钥留在仓库外
 - **还原层**：`restore.sh` 一键重放、`verify.sh` 与快照对账、`package-mapping.md` 记录非 Nix 包 → nixpkgs 的迁移映射
 
 ## Agent 入口
@@ -30,7 +31,10 @@ bash restore.sh              # 全量还原
 bash restore.sh --dry-run    # 预览不执行；真实还原有失败时退出码为 1
 bash restore.sh --only nix   # 只跑 nix 部分
 bash restore.sh --skip conda # 跳过 conda (慢, 140 env)
+bash restore.sh --only env   # 只还原加密环境变量
 ```
+
+环境变量详情、私钥迁移和故障排查见 [secrets/README.md](secrets/README.md)。
 
 ## 验证环境
 
@@ -39,6 +43,7 @@ bash restore.sh --skip conda # 跳过 conda (慢, 140 env)
 - 缺失或版本不一致：退出码 1。
 - 额外项、editable 包、Go 包名/二进制名映射等需人工核对：退出码 0，但会明确标注。
 - `conda-envs.txt` 混有名称、路径和重复 `base`，当前会标为 `manual`；`mamba-envs.txt` 若只含路径也会要求重新采集，不把名称与路径混合比较。
+- `verify.sh` 首先解密校验 `secrets/environment.json.age`；快照损坏或缺私钥时直接失败，不打印值。
 
 ```bash
 bash verify.sh               # 内容级对账：成员、版本、路径规范化
@@ -58,7 +63,16 @@ nix-config/
 │   ├── check_links.py     # 文档链接与输入路径检查
 │   ├── verify_env.py      # 内容级环境对账
 │   ├── test_verify_env.py # 对账离线测试
+│   ├── env_backup.py     # 按允许列表采集并 age 加密
+│   ├── env_restore.py    # 解密、校验并生成 shell/systemd 加载文件
+│   ├── env_common.py     # 环境变量安全解析与 age 工具封装
+│   ├── test_env.py       # 环境变量离线测试
 │   └── backup-compose.sh  # compose 多文件备份
+├── secrets/
+│   ├── age-recipient.txt       # age 公钥（可提交）
+│   ├── environment.allowlist   # 118 个批准变量名（可提交）
+│   ├── environment.json.age    # 加密环境快照（可提交）
+│   └── README.md               # 私钥备份与迁移说明
 ├── flake.nix              # Flake 入口 (nixpkgs unstable + home-manager)
 ├── home.nix               # Home Manager 主配置 (§A-§D 生效，§E-§K 历史清单)
 ├── restore.sh             # 一键还原脚本
@@ -123,6 +137,7 @@ home-manager switch --flake .#tony
 ```bash
 bash snapshots/refresh-snapshots.sh            # 更新快照
 bash snapshots/refresh-snapshots.sh --conda-yaml  # 导出 conda YAML (慢, 140 env)
+python3 -I _tools/env_backup.py --allow-missing --verify  # 更新加密环境变量快照
 nix flake update                               # 更新 flake inputs
 home-manager switch --flake .#tony             # 重新应用配置
 ```

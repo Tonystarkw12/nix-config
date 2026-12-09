@@ -5,9 +5,12 @@
 #   bash restore.sh              # 全量还原
 #   bash restore.sh --only nix   # 只跑 nix 部分
 #   bash restore.sh --skip conda # 跳过 conda
+#   bash restore.sh --only env   # 只还原加密环境变量
 #   bash restore.sh --dry-run    # 只打印, 不执行
 #
 # 前置条件:
+#   - Python 3 (环境变量阶段需要)
+#   - age, 或已安装 Nix (工具会用 nix shell 临时获取 age)
 #   - Nix 已安装 (https://nixos.org/download/)
 #   - home-manager 已安装 (https://nix-community.github.io/home-manager/)
 #   - 当前用户有 sudo 权限 (apt 需要)
@@ -35,6 +38,16 @@ while [[ $# -gt 0 ]]; do
       SKIP="$2"; shift 2 ;;
     *)         echo "未知参数: $1" >&2; exit 2 ;;
   esac
+done
+
+VALID_STAGES="env nix apt pip pipx npm pnpm cargo snap gem nvm mise uv duckdb conda"
+for selected in "$ONLY" "$SKIP"; do
+  [[ -z "$selected" ]] && continue
+  if [[ " $VALID_STAGES " != *" $selected "* ]]; then
+    echo "未知阶段: $selected" >&2
+    echo "可用阶段: $VALID_STAGES" >&2
+    exit 2
+  fi
 done
 
 run() {
@@ -65,25 +78,53 @@ log_step() {
   echo -e "${GREEN}━━━ $1 ━━━${NC}"
 }
 
+success() {
+  if $DRY_RUN; then
+    echo -e "${YELLOW}↪ dry-run, 不执行本阶段${NC}"
+  elif [[ $FAILURES -gt 0 ]]; then
+    echo -e "${YELLOW}⚠ 已有 $FAILURES 个命令失败, 不标记为完全成功${NC}"
+  else
+    echo -e "${GREEN}✓ $1${NC}"
+  fi
+}
+
 # ============================================================
-# 1. Nix / Home Manager (核心, 必跑)
+# 加密环境变量 (最先加载, 供后续安装使用)
+# ============================================================
+if should_run env; then
+  log_step "1/14 加密环境变量"
+  run "python3 -I _tools/env_restore.py --install"
+  if ! $DRY_RUN && [[ $FAILURES -gt 0 ]]; then
+    echo -e "${RED}环境变量还原失败, 停止后续安装${NC}" >&2
+    exit 1
+  fi
+  if ! $DRY_RUN && [[ -f "$HOME/.config/nix-config/environment.env" ]]; then
+    set -a
+    . "$HOME/.config/nix-config/environment.env"
+    set +a
+  fi
+fi
+
+
+# ============================================================
+# Nix / Home Manager (核心, 必跑)
 # ============================================================
 if should_run nix; then
-  log_step "1/13 Nix Home Manager"
+  log_step "2/14 Nix Home Manager"
   if ! command -v home-manager &>/dev/null; then
     echo -e "${RED}home-manager 未安装, 请先安装:${NC}"
     echo "  https://nix-community.github.io/home-manager/"
     exit 1
   fi
   run "home-manager switch --flake .#tony"
-  echo -e "${GREEN}✓ nix programs + home.packages 已还原${NC}"
+  success "nix programs + home.packages 已还原"
 fi
 
 # ============================================================
-# 2. APT 手动包 (需要 sudo)
+# APT 手动包 (需要 sudo)
 # ============================================================
 if should_run apt; then
-  log_step "2/13 APT 手动包"
+  log_step "3/14 APT 手动包"
   if [[ -f snapshots/apt-manual.txt ]]; then
     # 过滤掉已经由 nix 管理的包, 避免冲突
     NIX_MANAGED="git curl wget vim neovim tmux zsh jq ripgrep fd bat eza fzf htop btop"
@@ -107,17 +148,17 @@ if should_run apt; then
 fi
 
 # ============================================================
-# 3. Pip 全局包
+# Pip 全局包
 # ============================================================
 if should_run pip; then
-  log_step "3/13 Pip 全局包"
+  log_step "4/14 Pip 全局包"
   if [[ -f snapshots/pip-freeze.txt ]]; then
     # 排除 editable (-e) 安装, 那些需要单独处理
     GREP_PIP=$(command -v rg || command -v grep)
     PIP_COUNT=$($GREP_PIP -cv '^\-e\|^\#' snapshots/pip-freeze.txt 2>/dev/null || echo 0)
     echo "将安装 $PIP_COUNT 个 pip 包 (跳过 -e editable)"
-    run "pip install --user -r <($GREP_PIP -v '^\-e\|^\#' snapshots/pip-freeze.txt)"
-    echo -e "${GREEN}✓ pip 包已还原${NC}"
+    run "python3 -m pip install --user -r <($GREP_PIP -v '^\-e\|^\#' snapshots/pip-freeze.txt)"
+    success "pip 包已还原"
     echo -e "${YELLOW}注意: editable 包 (bruker-lark, topspincli 等) 需要手动 cd 到目录 pip install -e .${NC}"
   else
     echo -e "${YELLOW}snapshots/pip-freeze.txt 不存在, 跳过${NC}"
@@ -125,10 +166,10 @@ if should_run pip; then
 fi
 
 # ============================================================
-# 4. Pipx 包
+# Pipx 包
 # ============================================================
 if should_run pipx; then
-  log_step "4/13 Pipx 包"
+  log_step "5/14 Pipx 包"
   if [[ -f snapshots/pipx.txt ]] && command -v pipx &>/dev/null; then
     while read -r line; do
       [[ -z "$line" ]] && continue
@@ -137,17 +178,17 @@ if should_run pipx; then
       echo "  pipx install $pkg"
       run "pipx install $pkg -f" 2>/dev/null || echo -e "${YELLOW}  $pkg 已存在或安装失败, 跳过${NC}"
     done < snapshots/pipx.txt
-    echo -e "${GREEN}✓ pipx 包已还原${NC}"
+    success "pipx 包已还原"
   else
     echo -e "${YELLOW}pipx 未安装或快照不存在, 跳过${NC}"
   fi
 fi
 
 # ============================================================
-# 5. npm 全局包
+# npm 全局包
 # ============================================================
 if should_run npm; then
-  log_step "5/13 npm 全局包"
+  log_step "6/14 npm 全局包"
   if [[ -f snapshots/npm-global.txt ]]; then
     while read -r line; do
       [[ -z "$line" ]] && continue
@@ -157,17 +198,17 @@ if should_run npm; then
       echo "  npm install -g $pkg"
       run "npm install -g $pkg" 2>/dev/null || echo -e "${YELLOW}  $pkg 安装失败, 跳过${NC}"
     done < snapshots/npm-global.txt
-    echo -e "${GREEN}✓ npm 全局包已还原${NC}"
+    success "npm 全局包已还原"
   else
     echo -e "${YELLOW}snapshots/npm-global.txt 不存在, 跳过${NC}"
   fi
 fi
 
 # ============================================================
-# 6. pnpm + bun 全局包
+# pnpm + bun 全局包
 # ============================================================
 if should_run pnpm; then
-  log_step "6/13 pnpm & bun 全局包"
+  log_step "7/14 pnpm & bun 全局包"
   # pnpm
   if [[ -f snapshots/pnpm.txt ]] && command -v pnpm &>/dev/null; then
     PNPM_PKGS=$(cat snapshots/pnpm.txt | tr '\n' ' ')
@@ -189,14 +230,14 @@ if should_run pnpm; then
   else
     echo -e "${YELLOW}bun 未安装或快照不存在, 跳过${NC}"
   fi
-  echo -e "${GREEN}✓ pnpm & bun 包已还原${NC}"
+  success "pnpm & bun 包已还原"
 fi
 
 # ============================================================
-# 7. Cargo + Go 全局包
+# Cargo + Go 全局包
 # ============================================================
 if should_run cargo; then
-  log_step "7/13 Cargo & Go 全局包"
+  log_step "8/14 Cargo & Go 全局包"
   # cargo
   if [[ -f snapshots/cargo.txt ]] && command -v cargo &>/dev/null; then
     while read -r pkg; do
@@ -204,7 +245,7 @@ if should_run cargo; then
       echo "  cargo install $pkg"
       run "cargo install $pkg" 2>/dev/null || echo -e "${YELLOW}  $pkg 已存在或安装失败, 跳过${NC}"
     done < snapshots/cargo.txt
-    echo -e "${GREEN}✓ cargo 包已还原${NC}"
+    success "cargo 包已还原"
   else
     echo -e "${YELLOW}cargo 未安装或快照不存在, 跳过${NC}"
   fi
@@ -216,17 +257,17 @@ if should_run cargo; then
       echo "  go install ${pkg}@latest"
       run "go install ${pkg}@latest" 2>/dev/null || echo -e "${YELLOW}  $pkg 安装失败, 跳过${NC}"
     done < snapshots/go.txt
-    echo -e "${GREEN}✓ go 包已还原${NC}"
+    success "go 包已还原"
   else
     echo -e "${YELLOW}go 未安装或快照不存在, 跳过${NC}"
   fi
 fi
 
 # ============================================================
-# 8. Snap / Gem / Nvm / Mise / Uv / 本地二进制
+# Snap / Gem / Nvm / Mise / Uv / 本地二进制
 # ============================================================
 if should_run snap; then
-  log_step "8/13 Snap 包"
+  log_step "9/14 Snap 包"
   if [[ -f snapshots/snap.txt ]] && command -v snap &>/dev/null; then
     while read -r pkg; do
       [[ -z "$pkg" ]] && continue
@@ -239,7 +280,7 @@ if should_run snap; then
 fi
 
 if should_run gem; then
-  log_step "9/13 Ruby Gems"
+  log_step "10/14 Ruby Gems"
   if [[ -f snapshots/gem.txt ]] && command -v gem &>/dev/null; then
     while read -r pkg; do
       [[ -z "$pkg" ]] && continue
@@ -252,7 +293,7 @@ if should_run gem; then
 fi
 
 if should_run nvm; then
-  log_step "10/13 nvm Node 版本"
+  log_step "11/14 nvm Node 版本"
   export NVM_DIR="${NVM_DIR:-$HOME/.nvm}"
   if [[ -f snapshots/nvm-versions.txt ]] && [ -s "$NVM_DIR/nvm.sh" ]; then
     . "$NVM_DIR/nvm.sh" 2>/dev/null
@@ -267,7 +308,7 @@ if should_run nvm; then
 fi
 
 if should_run mise; then
-  log_step "11/13 mise 工具链"
+  log_step "12/14 mise 工具链"
   if [[ -f snapshots/mise.txt ]] && command -v mise &>/dev/null; then
     while read -r line; do
       [[ -z "$line" ]] && continue
@@ -300,10 +341,10 @@ if should_run uv; then
 fi
 
 # ============================================================
-# 12. DuckDB + uv python
+# DuckDB + uv python
 # ============================================================
 if should_run duckdb; then
-  log_step "12/13 DuckDB + uv python"
+  log_step "13/14 DuckDB + uv python"
   if [[ -f snapshots/duckdb.txt ]]; then
     while read -r ver; do
       [[ -z "$ver" ]] && continue
@@ -333,10 +374,10 @@ if should_run uv; then
 fi
 
 # ============================================================
-# 13. Conda / Mamba 环境
+# Conda / Mamba 环境
 # ============================================================
 if should_run conda; then
-  log_step "13/13 Conda / Mamba 环境"
+  log_step "14/14 Conda / Mamba 环境"
   CONDA_DIR="snapshots/conda"
   if [[ -d "$CONDA_DIR" ]]; then
     YAML_COUNT=$(ls "$CONDA_DIR"/*.yaml 2>/dev/null | wc -l)
@@ -351,7 +392,7 @@ if should_run conda; then
         run "conda env create -n $env_name -f $yaml" 2>/dev/null || echo -e "${YELLOW}  $env_name 创建失败${NC}"
       fi
     done
-    echo -e "${GREEN}✓ conda 环境已还原${NC}"
+    success "conda 环境已还原"
   else
     echo -e "${YELLOW}snapshots/conda/ 目录不存在${NC}"
     echo "运行 bash snapshots/refresh-snapshots.sh --conda-yaml 先导出环境"

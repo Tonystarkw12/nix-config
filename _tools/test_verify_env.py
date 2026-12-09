@@ -72,6 +72,10 @@ class CompareTests(unittest.TestCase):
                 result, _ = verify.check_one("pip", root / "pip-freeze.txt", ["pip", "freeze"], "pip")
             self.assertEqual(result.status, "match")
 
+    def test_pip_uses_current_interpreter_module(self):
+        pip_check = next(check for check in verify.CHECKS if check[0] == "pip")
+        self.assertEqual(pip_check[2], [sys.executable, "-m", "pip", "freeze"])
+
     def test_pip_missing_is_not_editable_manual(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)

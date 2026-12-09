@@ -9,3 +9,15 @@
 *.bak.*
 
 # snapshots/conda/ 纳入版本管理
+
+# 环境变量明文、私钥与本地缓存永不入库
+.env
+secrets/*.json
+secrets/*.env
+secrets/*.key
+secrets/*.pem
+secrets/.tmp*
+secrets/.environment.json.age.*
+secrets/.verify-*
+__pycache__/
+*.pyc
